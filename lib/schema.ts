@@ -43,3 +43,20 @@ export function faqPageSchema(items: { question: string; answer: string }[]) {
     mainEntity: items.map((f) => ({ "@type": "Question", name: f.question, acceptedAnswer: { "@type": "Answer", text: plain(f.answer) } })),
   };
 }
+
+/** BlogPosting for an article page, published by the spa (the DaySpa entity on every page). */
+export function articleSchema(a: { title: string; date: string; authorName: string; image: { src: string }; seo: { description: string } }, path: string) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline: a.title,
+    description: a.seo.description,
+    image: abs(a.image.src),
+    datePublished: a.date,
+    dateModified: a.date,
+    mainEntityOfPage: absoluteUrl(path),
+    author: { "@type": "Organization", name: a.authorName, url: absoluteUrl("/") },
+    publisher: { "@id": `${siteUrl}/#dayspa` },
+    inLanguage: "en-US",
+  };
+}
