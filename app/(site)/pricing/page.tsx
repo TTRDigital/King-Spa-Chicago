@@ -2,7 +2,7 @@ import { getPage } from "@/lib/content";
 import { pageMetadata } from "@/lib/seo";
 import { breadcrumbSchema } from "@/lib/schema";
 import { JsonLd } from "@/components/ui/JsonLd";
-import { PricingView } from "@/components/pages/Pricing";
+import { PricingV2 } from "@/components/v2/PricingV2";
 
 const PATH = "/pricing/";
 const crumbs = [{ name: "Pricing", path: PATH }];
@@ -17,7 +17,7 @@ export default async function Page() {
   return (
     <>
       <JsonLd data={breadcrumbSchema([{ name: "Home", path: "/" }, ...crumbs])} />
-      <PricingView data={page} />
+      <PricingV2 data={page} />
     </>
   );
 }

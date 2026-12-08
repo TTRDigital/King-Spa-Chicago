@@ -6,6 +6,17 @@ import { images } from "../images.ts";
 export const pricingPage = {
   seo: { title: "Pricing – King Spa Chicago", description: "" },
   banner: { korean: "가격", title: "King Spa Pricing" },
+  /** Version 2 design: the photo beside each price list (the old page's backgrounds are red-tinted). */
+  v2: {
+    eyebrow: "Price menu",
+    admissionImage: images.bathInside,
+    bodyScrubImage: images.scrubMittLeg,
+    massageImage: images.massage,
+    footChairImage: images.pricingFootChairBg,
+    facialImage: images.facial,
+    vSteamImage: images.vSteam,
+    planLabel: "Plan your spa day",
+  },
   admission: {
     image: images.scrubOilRed,
     heading: "King Spa's Price of Admission",

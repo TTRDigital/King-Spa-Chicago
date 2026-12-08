@@ -31,6 +31,19 @@
   --font-roboto: var(--ff-roboto), sans-serif;
   --font-urbanist: var(--ff-urbanist), sans-serif;
 
+  /* Version 2 design (quiet luxury): ivory and linen grounds, espresso for dark
+     sections, brushed gold accents, King Spa maroon as the brand colour. */
+  --color-ivory: #f7f2ea;
+  --color-linen: #ede4d6;
+  --color-stone: #e2d6c3;
+  --color-espresso: #241513;
+  --color-ink: #2b201b;
+  --color-muted: #6e625a;
+  --color-gold: #a9844e;
+  --color-gold-soft: #d9bf8f;
+  --font-display: var(--ff-cormorant), Georgia, serif;
+  --font-text: var(--ff-urbanist), system-ui, sans-serif;
+
   /* Elementor breakpoints: phone <= 767px, tablet <= 1024px. */
   --breakpoint-md: 48rem; /* 768px */
   --breakpoint-lg: 64.0625rem; /* 1025px: desktop menu from here up */
@@ -118,4 +131,61 @@ body:has([data-credit-hover]) .footer-credit:hover {
   .banner-red {
     background-image: url(/_img/images/backgrounds/banner-red-lion-1920.webp);
   }
+}
+
+/* ==========================================================================
+   Version 2 design: motion and small shared styles
+   ========================================================================== */
+
+/* Sections fade up as they scroll into view (components/v2/Reveal.tsx). */
+.v2-reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.9s cubic-bezier(0.2, 0.7, 0.2, 1), transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+.v2-reveal[data-shown] {
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .v2-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Slow drift on the hero photo. */
+@keyframes v2-drift {
+  from {
+    transform: scale(1.12) translate3d(0, 0, 0);
+  }
+  to {
+    transform: scale(1) translate3d(0, -1.5%, 0);
+  }
+}
+.v2-drift {
+  animation: v2-drift 18s cubic-bezier(0.2, 0.6, 0.3, 1) both;
+}
+
+/* Frosted dark card over photos. */
+.v2-glass {
+  background: rgb(36 21 19 / 0.55);
+  backdrop-filter: blur(14px) saturate(1.1);
+  -webkit-backdrop-filter: blur(14px) saturate(1.1);
+  border: 1px solid rgb(247 242 234 / 0.14);
+}
+
+/* Horizontal sliders: scroll-snap track without a visible scrollbar. */
+.v2-track {
+  scrollbar-width: none;
+}
+.v2-track::-webkit-scrollbar {
+  display: none;
+}
+
+/* The white logo file, drawn in any colour (header on light grounds). */
+.v2-logo {
+  -webkit-mask: url(/_img/images/brand/king-spa-sauna-logo-384.webp) center / contain no-repeat;
+  mask: url(/_img/images/brand/king-spa-sauna-logo-384.webp) center / contain no-repeat;
 }

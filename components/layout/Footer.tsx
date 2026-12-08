@@ -16,7 +16,7 @@ const SOCIAL_ICONS: Record<string, React.ReactNode> = {
   instagram: <path d="M12 7.3a4.7 4.7 0 1 0 0 9.4 4.7 4.7 0 0 0 0-9.4zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0zM21.9 8c-.1-1.5-.4-2.8-1.5-3.9S17.9 2.7 16.4 2.6c-1.5-.1-6.1-.1-7.6 0-1.5.1-2.8.4-3.9 1.5S3.5 6.5 3.4 8c-.1 1.5-.1 6.1 0 7.6.1 1.5.4 2.8 1.5 3.9s2.4 1.4 3.9 1.5c1.5.1 6.1.1 7.6 0 1.5-.1 2.8-.4 3.9-1.5s1.4-2.4 1.5-3.9c.1-1.5.1-6.1 0-7.6zm-2 9.2a3 3 0 0 1-1.7 1.7c-1.2.5-4 .4-5.3.4s-4.1.1-5.3-.4a3 3 0 0 1-1.7-1.7c-.5-1.2-.4-4-.4-5.3s-.1-4.1.4-5.3a3 3 0 0 1 1.7-1.7c1.2-.5 4-.4 5.3-.4s4.1-.1 5.3.4a3 3 0 0 1 1.7 1.7c.5 1.2.4 4 .4 5.3s.1 4.1-.4 5.3z" />,
   youtube: <path d="M22.5 7.2a2.8 2.8 0 0 0-2-2C18.8 4.8 12 4.8 12 4.8s-6.8 0-8.5.4a2.8 2.8 0 0 0-2 2C1.1 8.9 1.1 12 1.1 12s0 3.1.4 4.8a2.8 2.8 0 0 0 2 2c1.7.4 8.5.4 8.5.4s6.8 0 8.5-.4a2.8 2.8 0 0 0 2-2c.4-1.7.4-4.8.4-4.8s0-3.1-.4-4.8zM9.9 15.1V8.9l5.6 3.1z" />,
 };
-const iconFor = (label: string) => SOCIAL_ICONS[Object.keys(SOCIAL_ICONS).find((k) => label.toLowerCase().includes(k)) ?? "facebook"];
+export const iconFor = (label: string) => SOCIAL_ICONS[Object.keys(SOCIAL_ICONS).find((k) => label.toLowerCase().includes(k)) ?? "facebook"];
 
 /**
  * Maroon footer as on the old site (Elementor section, boxed 1408px). Column headings render in the bold sans the old site fell back to.

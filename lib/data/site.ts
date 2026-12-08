@@ -71,6 +71,8 @@ export const siteSettings = {
     addressHeading: "ADDRESS",
     addressHeadingHref: "/treatments/",
     address: "809 Civic Center Dr. Niles, IL 60714",
+    /** Version 2 design: the large line in the footer's closing band (the e-coupon page's intro heading). */
+    closingLine: "Step Into 500 Years Of Korean Healing Tradition",
     /** One line above the copyright: gift cards are sold onsite only. */
     giftCardNote: "Gift cards can only be purchased onsite at King Spa.",
     copyright: "Copyright © King Spa & Sauna. All Rights Reserved\nBlog | Sitemap | Policies | Terms & Conditions",

@@ -24,6 +24,29 @@ const faq = [
 
 export const homePage = {
   seo: { title: "King Spa Chicago", description: "" },
+  /**
+   * Version 2 design. Each fact comes from the site's own text: "For over 20 years" (intro),
+   * open 24/7 (hours), the 390°F Fire Sudatorium (saunas) and the $75 admission pass (FAQ).
+   */
+  v2: {
+    heroEyebrow: "Korean Spa & Sauna · Niles, Chicago",
+    heroImage: images.galleryHallway,
+    introImage: images.sudatoriumArch,
+    facts: [
+      { value: "20+", label: "Years in Chicago" },
+      { value: "24/7", label: "Open every day" },
+      { value: "390°F", label: "Fire Sudatorium" },
+      { value: "$75", label: "Day pass" },
+    ],
+    /** Photos for the treatment panels, in the order of treatments.cards (Massage, Body Scrubs, V-Steam, Facials). */
+    treatmentImages: [images.massage, images.scrubMittLeg, images.vSteam, images.facial],
+    spacesEyebrow: "Beyond the saunas",
+    planEyebrow: "Plan your visit",
+    planHeading: "Plan Your Spa Day",
+    planText: "Start with the day pass, add the treatments you would like and see your total.",
+    planNote: "An estimate from the prices on our pricing page. Treatments are booked once you arrive.",
+    appsImage: images.bathhousePool,
+  },
   hero: {
     heading: "The Authentic Korean Spa Experience",
     lines: ["A full-day wellness destination featuring specialty", "saunas, hot and cold pools, and traditional Korean body treatments."],

@@ -12,11 +12,12 @@ export const tangGarland = localFont({ src: "../public/fonts/TAN-Garland-Regular
 export const mulish = Mulish({ subsets: ["latin"], weight: ["200", "300", "400", "500", "600", "700", "800"], style: ["normal", "italic"], display: "swap", variable: "--ff-mulish", preload: false });
 export const tienne = Tienne({ subsets: ["latin"], weight: "400", display: "swap", variable: "--ff-tienne", preload: false });
 export const questrial = Questrial({ subsets: ["latin"], weight: "400", display: "swap", variable: "--ff-questrial", preload: false });
-export const cormorant = Cormorant_Garamond({ subsets: ["latin"], weight: ["400", "500", "600"], style: ["normal", "italic"], display: "swap", variable: "--ff-cormorant", preload: false });
+// Version 2 design: Cormorant Garamond (headlines) and Urbanist (text), both on every page, so preloaded.
+export const cormorant = Cormorant_Garamond({ subsets: ["latin"], weight: ["400", "500", "600"], style: ["normal", "italic"], display: "swap", variable: "--ff-cormorant" });
 export const dmSerif = DM_Serif_Display({ subsets: ["latin"], weight: "400", display: "swap", variable: "--ff-dmserif", preload: false });
 export const poppins = Poppins({ subsets: ["latin"], weight: ["500", "700"], display: "swap", variable: "--ff-poppins", preload: false });
 export const montserrat = Montserrat({ subsets: ["latin"], weight: ["400", "600"], display: "swap", variable: "--ff-montserrat", preload: false });
 export const roboto = Roboto({ subsets: ["latin"], weight: ["400", "500"], style: ["normal", "italic"], display: "swap", variable: "--ff-roboto", preload: false });
-export const urbanist = Urbanist({ subsets: ["latin"], weight: "400", display: "swap", variable: "--ff-urbanist", preload: false });
+export const urbanist = Urbanist({ subsets: ["latin"], weight: ["300", "400", "500", "600", "700"], display: "swap", variable: "--ff-urbanist" });
 
 export const fontVariables = [recoleta, tangGarland, mulish, tienne, questrial, cormorant, dmSerif, poppins, montserrat, roboto, urbanist].map((f) => f.variable).join(" ");
