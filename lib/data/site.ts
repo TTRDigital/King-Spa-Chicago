@@ -35,6 +35,7 @@ export const siteSettings = {
         { label: "V-Steam", href: "/v-steam/" },
       ] },
       { label: "Pricing", href: "/pricing/", children: [] },
+      { label: "Gift Cards", href: "https://store.kingspa.com/chicago/chicago-gift-card.html", children: [] },
       { label: "Blog", href: "/blog/", children: [] },
       { label: "rewards", href: "/reward/", children: [] },
     ],
@@ -71,8 +72,15 @@ export const siteSettings = {
     addressHeading: "ADDRESS",
     addressHeadingHref: "/treatments/",
     address: "809 Civic Center Dr. Niles, IL 60714",
-    /** One line above the copyright: gift cards are sold onsite only. */
-    giftCardNote: "Gift cards can only be purchased onsite at King Spa.",
+    /** Above the copyright, as on live: the gift card pickup rules (**bold** as there). The first line is the heading, in bold. */
+    giftCardPickup: [
+      "**IMPORTANT: GIFT CARD PICKUP REQUIREMENTS**",
+      "The name and address on the ID presented at pickup must match the billing or shipping address listed on the order.",
+      "If you are purchasing a gift card as a gift, please enter the recipient’s address as the **shipping address** during checkout.",
+      "**A valid government-issued photo ID is required to pick up all gift cards.**",
+      "If the address on the ID does not match the billing or shipping address on the order, we will be unable to release the gift card.",
+      "Thank you for your understanding and cooperation.",
+    ],
     copyright: "Copyright © King Spa & Sauna. All Rights Reserved\nBlog | Sitemap | Policies | Terms & Conditions",
     creditLabel: "WEBSITE BY",
     credit: { label: "TTR Digital Marketing", href: "https://ttrdigitalmarketing.com/" },

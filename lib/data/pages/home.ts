@@ -135,4 +135,10 @@ export const homePage = {
     text: "\u00a0Book your visit today at King Spa Chicago for an unforgettable wellness journey. Enjoy our renowned saunas, body scrubs, and facials tailored to rejuvenate your mind and body.",
     button: { label: "Visit King Spa", href: "/e-coupon/" },
   },
+  /** After "Book Your Spa Day", as on live: gift cards from the online store (opens in a new tab). */
+  giftCards: {
+    heading: "Gift Cards",
+    text: "You can now purchase King Spa Chicago gift cards online.",
+    button: { label: "Buy Gift Cards Online", href: "https://store.kingspa.com/chicago/chicago-gift-card.html" },
+  },
 };

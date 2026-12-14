@@ -2,6 +2,7 @@ import Image from "next/image";
 import type { eCouponPage } from "@/lib/data/pages/eCoupon";
 import { getSettings } from "@/lib/content";
 import { Reviews } from "@/components/ui/Reviews";
+import { ECouponForm } from "@/components/sections/ECouponForm";
 import { LocationHours } from "@/components/sections/LocationHours";
 
 /* Font Awesome icons, as the old page drew them. */
@@ -46,10 +47,10 @@ const STEP_ICONS = ["phone", "userPlus", "ticket"] as const;
 const h2 = "font-recoleta font-normal text-[22px] leading-[30.8px] text-maroon md:text-[35px] md:leading-[39.2px] lg:text-[50px] lg:leading-[56px]";
 const body = "font-mulish text-[14px] leading-[21px] text-[#002c39] lg:text-[15px] lg:leading-[22.5px]";
 
-/** E-Coupon (/e-coupon/), section by section as on chi.kingspa.com (the app version first shown at /e-coupon-staging/): the e-coupon comes from the Kingspa Rewards app. */
+/** E-Coupon (/e-coupon/), section by section as on chi.kingspa.com (the app version first shown at /e-coupon-staging/): the e-coupon comes from the Kingspa Rewards app, or by e-mail through the sign-up form. */
 export async function ECouponView({ data }: { data: typeof eCouponPage }) {
   const settings = await getSettings();
-  const { banner, apps, intro, howTo, terms, expect, dayPass, reviews, location } = data;
+  const { banner, apps, intro, howTo, form, terms, expect, dayPass, reviews, location } = data;
   return (
     <>
       {/* Banner: heading, line and the two store buttons, 244px above and below from 768px (150px on phones). */}
@@ -86,6 +87,17 @@ export async function ECouponView({ data }: { data: typeof eCouponPage }) {
             ))}
           </ul>
           <StoreButtons apps={apps} color="text-maroon" className="w-full" />
+        </div>
+      </section>
+
+      {/* Prefer not to download the app: the same maroon card, with the e-mail sign-up (form 70% of the card's width). */}
+      <section className="px-[10px] pt-[50px] pb-[40px] md:-my-[30px] md:px-0 md:pb-[50px] lg:py-[59px]">
+        <div className="mx-auto flex max-w-[1400px] flex-col gap-[20px] rounded-[29px_19px_107px_29px] border-b-[16px] border-rust bg-maroon px-[30px] py-[80px] text-center md:p-[40px]">
+          <h2 className="font-tang text-[20px] leading-[32px] font-normal text-white md:px-[20%] md:text-[35px] md:leading-[39.2px] lg:px-[15%] lg:text-[37px] lg:leading-[41.44px]">{form.heading}</h2>
+          <p className="mb-[14.4px] font-mulish text-[16px] leading-[24px] text-white md:text-[18px] md:leading-[27px]">{form.text}</p>
+          <div className="text-left">
+            <ECouponForm copy={form} />
+          </div>
         </div>
       </section>
 

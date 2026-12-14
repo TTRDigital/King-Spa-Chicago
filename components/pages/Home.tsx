@@ -26,7 +26,7 @@ function heroPhoneSrc(img: { src: string; width: number; height: number }) {
 
 export async function HomeView({ data }: { data: typeof homePage }) {
   const settings = await getSettings();
-  const { hero, intro, sanctuary, treatments, videos, gallery, reviews, location, faq, booking } = data;
+  const { hero, intro, sanctuary, treatments, videos, gallery, reviews, location, faq, booking, giftCards } = data;
   return (
     <div className="bg-cream">
       <JsonLd data={faqPageSchema(faq.items)} />
@@ -139,6 +139,22 @@ export async function HomeView({ data }: { data: typeof homePage }) {
           >
             {booking.button.label}
           </Link>
+        </div>
+      </section>
+
+      {/* Gift Cards (added on live after the booking section): the same card, the button opens the online store in a new tab. */}
+      <section className="mx-auto max-w-[1400px] px-[10px] pb-[60px] md:pb-[90px] lg:px-0">
+        <div className="mx-auto max-w-[1235px] rounded-[20px_20px_100px_20px] border-b-[10px] border-rust bg-maroon px-[24px] pt-[40px] pb-[50px] text-center md:rounded-[30px_30px_100px_30px] md:px-[60px] md:py-[60px]">
+          <h2 className="font-recoleta text-[30px] leading-[34px] font-normal text-white md:text-[40px] md:leading-[44px] lg:text-[48px] lg:leading-[52px]">{giftCards.heading}</h2>
+          <p className="mx-auto mt-[20px] max-w-[760px] font-mulish text-[15px] leading-[23px] text-white">{giftCards.text}</p>
+          <a
+            href={giftCards.button.href}
+            target="_blank"
+            rel="noopener"
+            className="mt-[30px] inline-block rounded-[4px] border border-rust bg-rust px-[36px] py-[18px] font-mulish text-[14px] leading-[14px] font-bold text-white uppercase transition-all duration-300 hover:border-white hover:bg-white hover:text-maroon"
+          >
+            {giftCards.button.label}
+          </a>
         </div>
       </section>
     </div>

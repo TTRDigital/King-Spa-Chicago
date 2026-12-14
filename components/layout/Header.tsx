@@ -13,7 +13,7 @@ const isExternal = (href: string) => /^https?:\/\//.test(href);
 
 function NavLink({ href, className, children, onClick }: { href: string; className?: string; children: React.ReactNode; onClick?: () => void }) {
   if (href === "#") return <a href="#" className={className} onClick={(e) => e.preventDefault()}>{children}</a>;
-  if (isExternal(href)) return <a href={href} className={className}>{children}</a>;
+  if (isExternal(href)) return <a href={href} target="_blank" rel="noopener" className={className}>{children}</a>;
   return <Link href={href} className={className} onClick={onClick}>{children}</Link>;
 }
 

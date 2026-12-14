@@ -2,6 +2,7 @@ import Image from "next/image";
 import type { pricingPage } from "@/lib/data/pages/pricing";
 import type { Img } from "@/lib/types";
 import { InnerBanner } from "@/components/sections/InnerBanner";
+import { Inline } from "@/components/ui/RichText";
 
 type Data = typeof pricingPage;
 type Table = Data["admission"]["tables"][number];
@@ -96,7 +97,7 @@ function CenteredBlock({
 
 /** Pricing (/pricing/). */
 export function PricingView({ data }: { data: Data }) {
-  const { admission, bodyScrub, massage, footChair, facial, vSteam, giftCards } = data;
+  const { admission, bodyScrub, massage, footChair, facial, vSteam, giftCardPickup } = data;
   return (
     <>
       <InnerBanner korean={data.banner.korean} title={data.banner.title} />
@@ -151,11 +152,18 @@ export function PricingView({ data }: { data: Data }) {
         <CenteredBlock block={facial} headingAlign="text-center" textClass="text-[14px] leading-[21px] lg:text-[15px] lg:leading-[22.5px]" />
         <CenteredBlock block={vSteam} overlap="-mt-[57px]" headingAlign="text-center" textClass="text-[14px] leading-[21px] lg:text-[15px] lg:leading-[22.5px]" />
 
-        {/* Gift Cards: a small card in the price sections' style (maroon, Tang heading, Mulish text), no link. */}
-        <section className="pb-[110px]">
-          <div className={`${tableBox} mx-[10px] px-[20px] py-[40px] text-center md:mx-auto md:w-[686px] md:rounded-[31px] md:px-[70px] md:py-[50px]`}>
-            <h4 className="font-tang text-[26px] leading-[39px] font-normal text-white md:text-[35px] md:leading-[52.5px] lg:text-[40px] lg:leading-[60px]">{giftCards.heading}</h4>
-            <p className="mt-[15px] font-mulish text-[14px] leading-[21px] text-white md:mt-[20px] lg:text-[15px] lg:leading-[22.5px]">{giftCards.text}</p>
+        {/* Gift card pickup requirements: the V-Steam photo card (686px, 70px padding; 40/20/100px on phones), Tang heading in bold, Mulish text. */}
+        <section className="pb-[100px]">
+          <div className="relative isolate mx-auto overflow-hidden rounded-[20px] px-[20px] pt-[40px] pb-[100px] text-center md:w-[686px] md:rounded-[31px] md:p-[70px]">
+            <Bg image={giftCardPickup.image} sizes="(max-width: 767px) 100vw, 686px" />
+            <h4 className="font-tang text-[26px] leading-[39px] font-bold text-white md:text-[35px] md:leading-[52.5px] lg:text-[40px] lg:leading-[60px]">{giftCardPickup.heading}</h4>
+            <div className="mt-[15px] font-mulish text-[14px] leading-[21px] text-white md:mt-[20px] lg:text-[15px] lg:leading-[22.5px]">
+              {giftCardPickup.paragraphs.map((p) => (
+                <p key={p} className="mb-[14.4px]">
+                  <Inline text={p} />
+                </p>
+              ))}
+            </div>
           </div>
         </section>
       </div>

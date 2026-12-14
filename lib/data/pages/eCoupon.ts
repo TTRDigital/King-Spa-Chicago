@@ -25,11 +25,27 @@ export const eCouponPage = {
       "3. Show your e-coupon in the app at the front desk when you visit.",
     ],
   },
+  /** Sign-up for guests who prefer not to use the app: posts to /api/lead.php, which forwards to GoHighLevel (it e-mails the coupon). */
+  form: {
+    heading: "Prefer Not to Download the App?",
+    text: "No problem. Sign up below and we’ll email your e-coupon to you instead. Please check your spam folder if you don’t see it.",
+    nameLabel: "Name",
+    namePlaceholder: "Enter Your Name",
+    emailLabel: "Email",
+    emailPlaceholder: "Email Address",
+    visitorsLabel: "Number Of Visitors",
+    visitorsPlaceholder: "Please Enter Number of Visitors",
+    dateLabel: "Visiting Date",
+    datePlaceholder: "Please Enter Visiting Date",
+    button: "Get My $45 Offer",
+    /** Shown in place of the form once it is sent. */
+    success: "Thank you! Your $45 e-coupon will be delivered to your inbox – be sure to check your spam if you don’t see it.",
+  },
   terms: {
     heading: "Terms & Conditions",
     contactLabel: "Questions? Contact",
     email: "ecoupon@kingspa.com",
-    text: "E-coupon offers, terms and expiration dates are shown in the Kingspa Rewards app. Offer applies to admission only at our Chicago location.\nThis offer cannot be combined with other promotions or third-party vouchers (including Groupon, LivingSocial, Amazon, or Gilt City). Food, beverages, and spa services are not included. Guests must be 8 years or older to enter the facility. Outside food, alcohol, glass containers, blankets, and pillows are not permitted.",
+    text: "E-coupon offers, terms and expiration dates are shown in the Kingspa Rewards app or in your e-coupon email. Offer applies to admission only at our Chicago location.\nThis offer cannot be combined with other promotions or third-party vouchers (including Groupon, LivingSocial, Amazon, or Gilt City). Food, beverages, and spa services are not included. Guests must be 8 years or older to enter the facility. Outside food, alcohol, glass containers, blankets, and pillows are not permitted.",
   },
   expect: {
     heading: "New to King Spa? Here's What to Expect",
