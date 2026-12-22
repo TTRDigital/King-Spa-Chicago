@@ -16,6 +16,7 @@ export function TreatmentBanner({
   koreanClassName,
   titleClassName,
   subtitleClassName,
+  titleAs: Title = "h2",
 }: {
   korean: string;
   title: string;
@@ -25,6 +26,8 @@ export function TreatmentBanner({
   koreanClassName: string;
   titleClassName: string;
   subtitleClassName: string;
+  /** The title's tag: h2 as on the old pages; a page written in TTR OS makes it the page's h1. */
+  titleAs?: "h1" | "h2";
 }) {
   return (
     <section
@@ -41,9 +44,9 @@ export function TreatmentBanner({
         className="absolute inset-0 -z-10 h-full w-full object-cover object-left-top"
       />
       <h2 className={`m-0 text-sand ${koreanClassName}`}>{korean}</h2>
-      <h2 className={`m-0 font-recoleta text-white ${titleClassName}`}>
+      <Title className={`m-0 font-recoleta text-white ${titleClassName}`}>
         {title}
-      </h2>
+      </Title>
       <h2 className={`m-0 font-recoleta text-white ${subtitleClassName}`}>
         {subtitle}
       </h2>

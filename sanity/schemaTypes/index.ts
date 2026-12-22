@@ -6,6 +6,7 @@
 import { defineArrayMember, defineField, defineType, type FieldDefinition } from "sanity";
 import { infer, titleFor, type Spec } from "../../lib/cms/spec";
 import { pageRegistry, postSample, settingsDoc } from "../../lib/data/registry";
+import { contentPageSample } from "../../lib/data/contentPage";
 
 const altImage = defineType({
   name: "altImage",
@@ -76,7 +77,17 @@ const postType = defineType({
   preview: { select: { title: "title", subtitle: "date", media: "image" } },
 });
 
-export const schemaTypes = [altImage, settingsType, ...pageTypes, postType];
+/** Pages written in TTR OS (TTR-3984): any number of them, each at its own /<section>/<page>/ address (lib/data/contentPage.ts). */
+const contentSpec = infer(contentPageSample);
+const contentPageType = defineType({
+  name: "contentPage",
+  title: "Page (written in TTR OS)",
+  type: "document",
+  fields: contentSpec.kind === "object" ? fields(contentSpec.fields) : [],
+  preview: { select: { title: "title", subtitle: "path", media: "image" } },
+});
+
+export const schemaTypes = [altImage, settingsType, ...pageTypes, postType, contentPageType];
 
 /** Pages and settings are single documents: their ID is their type name. */
 export const singletonTypes = new Set<string>([settingsDoc.id, ...Object.keys(pageRegistry)]);

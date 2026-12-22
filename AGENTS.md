@@ -58,6 +58,10 @@ On Vercel (`VERCEL` is set) the site builds as a normal Next.js app instead of a
 - Files only the Vercel build uses end in `.vercel.ts(x)`; files only the static export uses end in `.static.ts(x)` (`pageExtensions` in `next.config.ts`).
 - Vercel environment variables (Production and Preview): `PREVIEW_SECRET` (the same secret saved in TTR OS's site connection) and `SANITY_READ_TOKEN` (a Sanity Viewer token). Without either, the link answers "Previews are not set up on this site."
 
+## Pages written in TTR OS (`contentPage`)
+
+New pages written in TTR OS are Sanity `contentPage` documents (/cms > "Page (written in TTR OS)"; shape in `lib/data/contentPage.ts`). Each one shows at its own two-part address, `/<section>/<page>/` (for example `/spa/cold-plunge/`), in the Facials page's layout and stylesheet (`components/pages/ContentPage.tsx`; the banner title is the page's h1). A blog post wins an address both claim. They are built into the SiteGround export and the sitemap once published; with none published the export is exactly as before. One-part addresses (`/cold-plunge/`) are not possible in the static export without a page there at every build (Next.js refuses an empty dynamic route), so they are not used.
+
 ## The e-coupon form
 
 The sign-up on `/e-coupon/` ("Prefer Not to Download the App?") posts to `/api/lead.php`. Same fields as the old form: Name, Email, Number Of Visitors (required), Visiting Date. Client and server validation, a hidden honeypot field plus a timing check (dropped only when both say spam; one alone is delivered with a `suspected-spam` tag), a per-IP rate limit, UTM/gclid attribution. Payload: flat JSON with `name`, `first_name`, `last_name`, `email`, `number_of_visitors`, `visiting_date`, `tags` (`website-lead`, `e-coupon-45`), `spam_check`, `page_url`, `landing_page`, `referrer` and the UTM fields. The old WordPress form e-mailed the coupon itself; now a GoHighLevel automation on that webhook must send it. **Without a webhook configured the form accepts requests but does not forward them** (the PHP error log says so).
