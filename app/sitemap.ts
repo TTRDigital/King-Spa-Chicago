@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { getContentPages, getPosts } from "@/lib/content";
 import { pageRegistry } from "@/lib/data/registry";
 import { absoluteUrl } from "@/lib/site";
+import { contentSitemapPaths } from "@/lib/data/contentPage";
 
 export const dynamic = "force-static";
 
@@ -13,6 +14,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...Object.values(pageRegistry).map((p) => ({ url: absoluteUrl(p.path), changeFrequency: "monthly" as const, priority: p.path === "/" ? 1 : 0.8 })),
     ...posts.map((p) => ({ url: absoluteUrl(`/${p.category}/${p.slug}/`), lastModified: p.date, changeFrequency: "monthly" as const, priority: 0.6 })),
     // pages written in TTR OS (TTR-3984), once published
-    ...pages.filter((p) => !taken.has(p.path)).map((p) => ({ url: absoluteUrl(p.path), changeFrequency: "monthly" as const, priority: 0.8 })),
+    ...contentSitemapPaths(pages, taken).map((path) => ({ url: absoluteUrl(path), changeFrequency: "monthly" as const, priority: 0.8 })),
   ];
 }

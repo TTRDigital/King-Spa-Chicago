@@ -5,9 +5,10 @@ import { breadcrumbSchema } from "@/lib/schema";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { PostView } from "@/components/pages/Post";
 import { ContentPageView } from "@/components/pages/ContentPage";
+import { contentBreadcrumbs } from "@/lib/data/contentPage";
 
 /** Blog posts at /<category>/<slug>/, the old WordPress permalink shape (/uncategorized/the-authentic-korean-spa-experience/), and pages written in
- *  TTR OS at /<section>/<page>/ (TTR-3984; a blog post wins an address both claim). Shared by page.static.tsx (the SiteGround export: only what is
+ *  TTR OS at /<section>/<page>/ (the engine uses /korean-spa/<page>/) (TTR-3984; a blog post wins an address both claim). Shared by page.static.tsx (the SiteGround export: only what is
  *  published at build time) and page.vercel.tsx (Vercel: a new draft post or page opens in a TTR OS preview). */
 export async function generateStaticParams() {
   const [posts, pages] = await Promise.all([getPosts(), getContentPages()]);
@@ -41,7 +42,7 @@ export async function PostPage({ params }: { params: Promise<{ category: string;
     const page = found.page;
     return (
       <>
-        <JsonLd data={breadcrumbSchema([{ name: "Home", path: "/" }, { name: page.title, path: page.path }])} />
+        <JsonLd data={breadcrumbSchema(contentBreadcrumbs(page))} />
         <ContentPageView page={page} />
       </>
     );

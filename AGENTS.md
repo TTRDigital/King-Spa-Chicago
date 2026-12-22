@@ -60,7 +60,7 @@ On Vercel (`VERCEL` is set) the site builds as a normal Next.js app instead of a
 
 ## Pages written in TTR OS (`contentPage`)
 
-New pages written in TTR OS are Sanity `contentPage` documents (/cms > "Page (written in TTR OS)"; shape in `lib/data/contentPage.ts`). Each one shows at its own two-part address, `/<section>/<page>/` (for example `/spa/cold-plunge/`), in the Facials page's layout and stylesheet (`components/pages/ContentPage.tsx`; the banner title is the page's h1). A blog post wins an address both claim. They are built into the SiteGround export and the sitemap once published; with none published the export is exactly as before. One-part addresses (`/cold-plunge/`) are not possible in the static export without a page there at every build (Next.js refuses an empty dynamic route), so they are not used.
+New pages written in TTR OS are Sanity `contentPage` documents (/cms > "Page (written in TTR OS)"; shape in `lib/data/contentPage.ts`). Each one shows at its own two-part address, `/<section>/<page>/` (TTR OS uses `/korean-spa/<page>/`, for example `/korean-spa/cold-plunge/`; the bare `/korean-spa/` has no page, so nothing links to it and the sitemap never lists it; `npm test` checks that), in the Facials page's layout and stylesheet (`components/pages/ContentPage.tsx`; the banner title is the page's h1). A blog post wins an address both claim. They are built into the SiteGround export and the sitemap once published; with none published the export is exactly as before. One-part addresses (`/cold-plunge/`) are not possible in the static export without a page there at every build (Next.js refuses an empty dynamic route), so they are not used.
 
 ## The e-coupon form
 
