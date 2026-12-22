@@ -43,13 +43,15 @@ export function TreatmentBanner({
         sizes="100vw"
         className="absolute inset-0 -z-10 h-full w-full object-cover object-left-top"
       />
-      <h2 className={`m-0 text-sand ${koreanClassName}`}>{korean}</h2>
+      {korean ? <h2 className={`m-0 text-sand ${koreanClassName}`}>{korean}</h2> : null}
       <Title className={`m-0 font-recoleta text-white ${titleClassName}`}>
         {title}
       </Title>
-      <h2 className={`m-0 font-recoleta text-white ${subtitleClassName}`}>
-        {subtitle}
-      </h2>
+      {subtitle ? (
+        <h2 className={`m-0 font-recoleta text-white ${subtitleClassName}`}>
+          {subtitle}
+        </h2>
+      ) : null}
     </section>
   );
 }
