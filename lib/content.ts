@@ -8,6 +8,7 @@ import { dataset, projectId } from "@/sanity/env";
 import { pageRegistry, posts as fallbackPosts, settingsDoc, type PageData, type PageId } from "@/lib/data/registry";
 import type { SiteSettings } from "@/lib/data/site";
 import type { Post } from "@/lib/data/posts";
+import { isContentPath, type ContentPage } from "@/lib/data/contentPage";
 
 /*
  * Content for every page: the built-in copy (lib/data) with whatever is
@@ -38,4 +39,16 @@ export const getPosts = cache(async (): Promise<Post[]> => {
     const base = fallbackPosts.find((p) => p.slug === cms.slug) ?? fallbackPosts[0];
     return merge(base, cms) as Post;
   });
+});
+
+/** Pages written in TTR OS (TTR-3984), each at its own /<section>/<page>/ address. None are built in: an empty list until one is published
+ *  (or, in a Vercel draft preview, saved as a draft). A document without the basics (an address, a title, a banner title) is left out. */
+export const getContentPages = cache(async (): Promise<ContentPage[]> => {
+  const raw = await sanityFetch<unknown[]>(`*[_type == "contentPage" && defined(path)]`, {}, ["contentPage"]);
+  return (raw ?? [])
+    .map((r) => fromSanity(r, projectId, dataset) as Partial<ContentPage>)
+    .filter((p): p is Partial<ContentPage> & { path: string; title: string } => isContentPath(p.path) && typeof p.title === "string" && !!p.title.trim() && typeof p.banner?.title === "string" && !!p.banner.title.trim())
+    .map((p) => ({ intro: [], sections: [], faqs: [], cta: null, image: null, ...p,
+      banner: { korean: p.banner?.korean ?? "", title: p.banner!.title, subtitle: p.banner?.subtitle ?? "" },
+      seo: { title: p.seo?.title || p.title, description: p.seo?.description ?? "" } }) as ContentPage);
 });
