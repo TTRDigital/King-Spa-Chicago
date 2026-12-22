@@ -51,6 +51,13 @@ Repository **variables** (not secrets): `SANITY_PROJECT_ID` (optional override),
 
 **Publish → live:** in sanity.io/manage > API > Webhooks, add a webhook: URL `https://api.github.com/repos/TTRDigital/King-Spa-Chicago/dispatches`, method POST, triggers create/update/delete, projection `{"event_type": "sanity-publish"}`, headers `Authorization: Bearer <GitHub fine-grained token with Contents: read and write on this repo>` and `Accept: application/vnd.github+json`.
 
+## TTR OS draft previews (Vercel only)
+
+On Vercel (`VERCEL` is set) the site builds as a normal Next.js app instead of a static export, so TTR OS can show a page's Sanity draft before it is published: a signed link `/api/preview?path=<page>&exp=<unix seconds>&sig=<hex HMAC-SHA256 of "<path>\n<exp>" with PREVIEW_SECRET>` turns on draft mode and opens the page, and while it is on every Sanity read uses the drafts. A blog post that is only a draft opens too. `/api/preview/exit` turns it off. The SiteGround build is unchanged (static export, no preview).
+
+- Files only the Vercel build uses end in `.vercel.ts(x)`; files only the static export uses end in `.static.ts(x)` (`pageExtensions` in `next.config.ts`).
+- Vercel environment variables (Production and Preview): `PREVIEW_SECRET` (the same secret saved in TTR OS's site connection) and `SANITY_READ_TOKEN` (a Sanity Viewer token). Without either, the link answers "Previews are not set up on this site."
+
 ## The e-coupon form
 
 The sign-up on `/e-coupon/` ("Prefer Not to Download the App?") posts to `/api/lead.php`. Same fields as the old form: Name, Email, Number Of Visitors (required), Visiting Date. Client and server validation, a hidden honeypot field plus a timing check (dropped only when both say spam; one alone is delivered with a `suspected-spam` tag), a per-IP rate limit, UTM/gclid attribution. Payload: flat JSON with `name`, `first_name`, `last_name`, `email`, `number_of_visitors`, `visiting_date`, `tags` (`website-lead`, `e-coupon-45`), `spam_check`, `page_url`, `landing_page`, `referrer` and the UTM fields. The old WordPress form e-mailed the coupon itself; now a GoHighLevel automation on that webhook must send it. **Without a webhook configured the form accepts requests but does not forward them** (the PHP error log says so).
