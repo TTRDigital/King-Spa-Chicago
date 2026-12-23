@@ -51,6 +51,12 @@ jobs:
 
       - run: npm ci
 
+      - name: vercel.json matches public/.htaccess
+        run: node scripts/vercel-config.mjs --check
+
+      - name: Tests (the form, the forwarding and the links)
+        run: npm test
+
       - name: Build static site
         run: npm run build
 

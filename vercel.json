@@ -1,10 +1,1474 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "13"
+        }
+      ],
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "13"
+        }
+      ],
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "293"
+        }
+      ],
+      "destination": "/pricing/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "293"
+        }
+      ],
+      "destination": "/pricing/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "293"
+        }
+      ],
+      "destination": "/pricing/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "293"
+        }
+      ],
+      "destination": "/pricing/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "318"
+        }
+      ],
+      "destination": "/body-scrub/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "318"
+        }
+      ],
+      "destination": "/body-scrub/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "318"
+        }
+      ],
+      "destination": "/body-scrub/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "318"
+        }
+      ],
+      "destination": "/body-scrub/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "352"
+        }
+      ],
+      "destination": "/e-coupon/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "352"
+        }
+      ],
+      "destination": "/e-coupon/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "352"
+        }
+      ],
+      "destination": "/e-coupon/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "352"
+        }
+      ],
+      "destination": "/e-coupon/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "494"
+        }
+      ],
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "494"
+        }
+      ],
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "494"
+        }
+      ],
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "494"
+        }
+      ],
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "509"
+        }
+      ],
+      "destination": "/facials/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "509"
+        }
+      ],
+      "destination": "/facials/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "509"
+        }
+      ],
+      "destination": "/facials/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "509"
+        }
+      ],
+      "destination": "/facials/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "514"
+        }
+      ],
+      "destination": "/massagetherapy/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "514"
+        }
+      ],
+      "destination": "/massagetherapy/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "514"
+        }
+      ],
+      "destination": "/massagetherapy/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "514"
+        }
+      ],
+      "destination": "/massagetherapy/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "523"
+        }
+      ],
+      "destination": "/sauna-healing-rooms/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "523"
+        }
+      ],
+      "destination": "/sauna-healing-rooms/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "523"
+        }
+      ],
+      "destination": "/sauna-healing-rooms/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "523"
+        }
+      ],
+      "destination": "/sauna-healing-rooms/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "609"
+        }
+      ],
+      "destination": "/first-time-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "609"
+        }
+      ],
+      "destination": "/first-time-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "609"
+        }
+      ],
+      "destination": "/first-time-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "609"
+        }
+      ],
+      "destination": "/first-time-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "646"
+        }
+      ],
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "646"
+        }
+      ],
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "646"
+        }
+      ],
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "646"
+        }
+      ],
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "704"
+        }
+      ],
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "704"
+        }
+      ],
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "704"
+        }
+      ],
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "704"
+        }
+      ],
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "832"
+        }
+      ],
+      "destination": "/v-steam/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "832"
+        }
+      ],
+      "destination": "/v-steam/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "832"
+        }
+      ],
+      "destination": "/v-steam/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "832"
+        }
+      ],
+      "destination": "/v-steam/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "1036"
+        }
+      ],
+      "destination": "/reward/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "1036"
+        }
+      ],
+      "destination": "/reward/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "1036"
+        }
+      ],
+      "destination": "/reward/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "1036"
+        }
+      ],
+      "destination": "/reward/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "1317"
+        }
+      ],
+      "destination": "/body-scrub/mens-body-scrubs/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "1317"
+        }
+      ],
+      "destination": "/body-scrub/mens-body-scrubs/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "1317"
+        }
+      ],
+      "destination": "/body-scrub/mens-body-scrubs/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "1317"
+        }
+      ],
+      "destination": "/body-scrub/mens-body-scrubs/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "1395"
+        }
+      ],
+      "destination": "/body-scrub/womens-body-scrubs/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "1395"
+        }
+      ],
+      "destination": "/body-scrub/womens-body-scrubs/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "1395"
+        }
+      ],
+      "destination": "/body-scrub/womens-body-scrubs/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "1395"
+        }
+      ],
+      "destination": "/body-scrub/womens-body-scrubs/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "1573"
+        }
+      ],
+      "destination": "/fall-sale/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "1573"
+        }
+      ],
+      "destination": "/fall-sale/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "1573"
+        }
+      ],
+      "destination": "/fall-sale/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "1573"
+        }
+      ],
+      "destination": "/fall-sale/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "1447"
+        }
+      ],
+      "destination": "/uncategorized/the-authentic-korean-spa-experience/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "1447"
+        }
+      ],
+      "destination": "/uncategorized/the-authentic-korean-spa-experience/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "1447"
+        }
+      ],
+      "destination": "/uncategorized/the-authentic-korean-spa-experience/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "1447"
+        }
+      ],
+      "destination": "/uncategorized/the-authentic-korean-spa-experience/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "author",
+          "value": "1"
+        }
+      ],
+      "destination": "/author/ttr/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "author",
+          "value": "1"
+        }
+      ],
+      "destination": "/author/ttr/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "author",
+          "value": "3"
+        }
+      ],
+      "destination": "/author/ahsan/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "author",
+          "value": "3"
+        }
+      ],
+      "destination": "/author/ahsan/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "author",
+          "value": "4"
+        }
+      ],
+      "destination": "/author/subhan/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "author",
+          "value": "4"
+        }
+      ],
+      "destination": "/author/subhan/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "author",
+          "value": "6"
+        }
+      ],
+      "destination": "/author/ryan/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "author",
+          "value": "6"
+        }
+      ],
+      "destination": "/author/ryan/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "cat",
+          "value": "1"
+        }
+      ],
+      "destination": "/category/uncategorized/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "cat",
+          "value": "1"
+        }
+      ],
+      "destination": "/category/uncategorized/",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/DSC07318:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).webp",
+      "destination": "/images/treatments/mens-body-scrub.webp",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/Gallery-4:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
+      "destination": "/images/facility/lounge-red-chairs.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/Gold-Sauna-Inside:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/saunas/gold-sauna-inside.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/Group-1597881732-2:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/treatments/body-scrub-back-red.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/Group-1597883733:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/facility/fire-sudatorium-lounge-arch.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/Image-L1090229:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
+      "destination": "/images/facility/restaurant-counter.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/King-Spa-Sauna-1:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/brand/king-spa-sauna-logo.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/King-Spa-Sauna-1-1:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/saunas/guests-resting-bamboo-mats.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/King-Spa-Sauna-Background:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/treatments/card-body-scrub.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/King-Spa-Sauna-Background-1:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/treatments/card-massage.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/King-Spa-Sauna-Background-2:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/treatments/card-v-steam.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/King-Spa-Sauna-Background-3:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/treatments/card-facial.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/Mask-group:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/icons/step-steam-soak.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/Mask-group-1:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/icons/step-exfoliation.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/Mask-group-2:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/icons/step-rinse.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/Photos-Operations-3:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).webp",
+      "destination": "/images/gallery/guests-face-masks.webp",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/Photos-Operations-3-1:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).webp",
+      "destination": "/images/gallery/sauna-door-mural.webp",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/Photos-Operations-3-2:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).webp",
+      "destination": "/images/gallery/dining-utensil-station.webp",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/Photos-Operations-3-3:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).webp",
+      "destination": "/images/gallery/korean-meals.webp",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/Photos-from-Operations-3:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).webp",
+      "destination": "/images/gallery/exterior-entrance.webp",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/Photos-from-Operations-3-1:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).webp",
+      "destination": "/images/gallery/dining-hall.webp",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/Steam-Room-Image:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).webp",
+      "destination": "/images/facility/steam-room.webp",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/Subtract:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).svg",
+      "destination": "/images/brand/lion-mane-accent.svg",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/TangTang-1:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
+      "destination": "/images/facility/bathhouse-pool.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/cropped-icono-1:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/brand/site-icon.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/facial-icon-1:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/icons/hydration.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/facilities_1:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
+      "destination": "/images/gallery/lounge-fire-sudatorium.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/hallway_king:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
+      "destination": "/images/gallery/hallway-salt-dome.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/icon-1.svg-fill:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/icons/deep-exfoliation.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/icon-2.svg-fill:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/icons/circulation.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/unnamed-1:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).webp",
+      "destination": "/images/gallery/exterior-dusk.webp",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/unnamed-2:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).webp",
+      "destination": "/images/gallery/salt-room-dome.webp",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/unnamed-34:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).webp",
+      "destination": "/images/gallery/lion-statue.webp",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/unnamed-58:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).webp",
+      "destination": "/images/gallery/amethyst-geodes.webp",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/unnamed-67:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).webp",
+      "destination": "/images/gallery/red-healing-room.webp",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/unnamed-71:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).webp",
+      "destination": "/images/gallery/fried-rice-meal.webp",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/unnamed-84:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).webp",
+      "destination": "/images/gallery/entrance-lion-night.webp",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/unnamed-92:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).webp",
+      "destination": "/images/gallery/golden-buddha.webp",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/12/unnamed-97:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).webp",
+      "destination": "/images/gallery/cinema-room.webp",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/01/Desktop-4-1:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
+      "destination": "/images/backgrounds/banner-red-lion.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/01/Desktop-4-2:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
+      "destination": "/images/backgrounds/banner-red-lion-wide.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/01/Group-1597883733-1:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/facility/fire-sudatorium-lounge-arch.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/01/Heading-3-:any([^/]+)-Book-your-scrub_:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/icons/number-01.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/01/Heading-3-:any([^/]+)-Book-your-scrub_-1:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/icons/number-02.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/01/Heading-3-:any([^/]+)-Book-your-scrub_-2:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/icons/number-03.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/01/Heading-3-:any([^/]+)-Book-your-scrub_-3:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/icons/number-04.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/01/Heading-3-:any([^/]+)-Book-your-scrub_-4:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/icons/number-05.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/01/Rectangle-161124872-3:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/saunas/card-ocher-room.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/01/Rectangle-161124872-4:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/saunas/card-ice-room.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/01/Rectangle-161124872-6-1:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/saunas/card-gold-pyramid.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/01/Rectangle-161124872-7:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/saunas/card-fire-sudatorium.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/01/amethyst-5:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
+      "destination": "/images/saunas/amethyst-hinoki.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/01/baserock-4:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
+      "destination": "/images/saunas/base-rock-sauna.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/01/bathinside:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
+      "destination": "/images/facility/bathhouse-hot-tub.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/01/bulgama-3:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
+      "destination": "/images/saunas/bul-ga-ma-room.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/01/charcoal-3:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
+      "destination": "/images/saunas/charcoal-room.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/01/fire-1:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
+      "destination": "/images/saunas/fire-sudatorium.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/01/ice-1:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
+      "destination": "/images/saunas/ice-room.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/01/image-spa-:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/treatments/exfoliating-mitt.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/01/ocher-2:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
+      "destination": "/images/saunas/ocher-sauna.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/01/pyramid-7:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
+      "destination": "/images/saunas/gold-pyramid.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/01/salt-3:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
+      "destination": "/images/saunas/salt-room.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/02/Baserock-Sauna-1_King-Spa-Chicago:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
+      "destination": "/images/saunas/base-rock-sauna.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/02/Charcoal-Room-2_King-Spa-Chicago:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
+      "destination": "/images/saunas/charcoal-room-shelves.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/02/DSC04968:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
+      "destination": "/images/treatments/v-steam-herb-treatment.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/02/Desktop-4-1:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
+      "destination": "/images/backgrounds/banner-red-lion.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/02/Fire-Sudatorium-4_King-Spa-Chicago:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
+      "destination": "/images/saunas/fire-sudatorium-guests.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/02/Group-1597880451:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/rewards/rewards-app-qr-codes.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/02/Group-2147234483-1:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).svg",
+      "destination": "/images/rewards/rewards-badge.svg",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/02/Ice-Room-4_King-Spa-Chicago:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
+      "destination": "/images/saunas/ice-room-guests.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/02/JPT3962-1jpg:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
+      "destination": "/images/treatments/foot-massage.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/02/JPT3983-1jpg:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
+      "destination": "/images/saunas/amethyst-room.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/02/Mask-group:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/icons/earn-points.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/02/Ocher-Room-4_King-Spa-Chicago:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
+      "destination": "/images/saunas/ocher-room.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/02/Pyramid-Room-4_King-Spa-Chicago:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
+      "destination": "/images/saunas/gold-pyramid-guests.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/02/Salt-Room-3_King-Spa-Chicago:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
+      "destination": "/images/saunas/salt-room.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/02/Untitled-design:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/saunas/card-charcoal.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/02/base-rock:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/saunas/card-base-rock.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/02/bulgama:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/saunas/card-bul-ga-ma.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/02/icon-017263:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/icons/app-entry-price.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/02/icon-17263:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/icons/members-deals.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/02/icon-72431:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/icons/point-tracking.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/02/icon-761423:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/icons/welcome-points.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/02/icon-861523:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/icons/redeem.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/02/image:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
+      "destination": "/images/saunas/card-amethyst-salt.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/02/salt-room:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
+      "destination": "/images/saunas/card-salt-dome.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/02/smiling-young-woman-procedure-face:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
+      "destination": "/images/treatments/facial-treatment.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/02/unnamed-90:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).webp",
+      "destination": "/images/saunas/bulgama-guest.webp",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/03/Desktop-4-1:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
+      "destination": "/images/backgrounds/banner-red-lion.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/03/Group-1597881732-1-scaled-1:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/treatments/body-scrub-oil-red.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/03/Group-1597881732-scaled-1:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/treatments/body-scrub-back-red-wide.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/03/Group-1597881734-scaled-1:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/treatments/pricing-v-steam-bg.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/03/King-Spa-Sauna-Background-1:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/treatments/pricing-foot-chair-bg.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/03/V-steam1-scaled-1:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/treatments/foot-massage-red.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/04/1776172152757:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
+      "destination": "/images/blog/authentic-korean-spa-experience.png",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/04/King_Spa_and_Sauna_Full_Size31-1:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).webp",
+      "destination": "/images/facility/red-healing-room-wide.webp",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/10/00-image-fixed:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
+      "destination": "/images/promo/fall-sale-banner.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/10/02-curved-heated-therapy-room-with-reclinin:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
+      "destination": "/images/promo/heated-therapy-room.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/10/03-warm-wood-lined-sauna-room-at-king-spa-c:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
+      "destination": "/images/promo/restaurant.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/e-coupon-staging/",
+      "destination": "/e-coupon/",
+      "permanent": true
+    },
+    {
+      "source": "/about-us/",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/day-pass/",
+      "destination": "/e-coupon/",
+      "permanent": true
+    },
+    {
+      "source": "/e-coupon-page/",
+      "destination": "/e-coupon/",
+      "permanent": true
+    },
+    {
+      "source": "/explore/",
+      "destination": "/sauna-healing-rooms/",
+      "permanent": true
+    },
+    {
+      "source": "/massage/",
+      "destination": "/massagetherapy/",
+      "permanent": true
+    },
+    {
+      "source": "/treatments/",
+      "destination": "/pricing/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/:map(sitemap_index|wp-sitemap|wp-sitemap-[a-z0-9_-]+).xml",
+      "destination": "/sitemap.xml",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
-      "has": [{ "type": "host", "value": "(?<sub>.*)\\.vercel\\.app" }],
-      "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }]
+      "has": [
+        {
+          "type": "host",
+          "value": "(?<sub>.*)\\.vercel\\.app"
+        }
+      ],
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
     }
   ]
 }

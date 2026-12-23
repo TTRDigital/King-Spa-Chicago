@@ -1,0 +1,2 @@
+# The SiteGround form handler: PHP does not run on Vercel, app/api/lead.php/route.vercel.ts answers there.
+/public/api

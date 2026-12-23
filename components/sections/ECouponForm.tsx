@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import "flatpickr/dist/flatpickr.css";
-import { ATTRIBUTION_STORAGE_KEY } from "@/lib/lead-options";
+import { ATTRIBUTION_STORAGE_KEY, NOT_SENT } from "@/lib/lead-options";
 import type { eCouponPage } from "@/lib/data/pages/eCoupon";
 
 type Copy = (typeof eCouponPage)["form"];
@@ -12,9 +12,10 @@ type Errors = Partial<Record<Field, string>>;
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 /**
- * The e-coupon sign-up, with the old Fluent form's fields (Name, Email,
- * Number Of Visitors *, Visiting Date). Posts JSON to /api/lead.php, which
- * forwards it to GoHighLevel; GoHighLevel sends the coupon email. The date
+ * The e-coupon sign-up, with the old Fluent form's fields (Name, Email *,
+ * Number Of Visitors *, Visiting Date). Posts JSON to /api/lead.php (on Vercel
+ * app/api/lead.php), which forwards it to GoHighLevel; GoHighLevel sends the
+ * coupon email, so an address is needed. The thank-you shows only when that worked. The date
  * field opens the same Flatpickr calendar as live (Monday first, d/m/Y).
  */
 export function ECouponForm({ copy }: { copy: Copy }) {
@@ -44,7 +45,8 @@ export function ECouponForm({ copy }: { copy: Copy }) {
     const errs: Errors = {};
     if (!values.visitors) errs.visitors = "This field is required";
     else if (!/^[1-9]\d{0,2}$/.test(values.visitors)) errs.visitors = "Please enter a valid number.";
-    if (values.email && !EMAIL.test(values.email)) errs.email = "Please enter a valid email address.";
+    if (!values.email) errs.email = "This field is required";
+    else if (!EMAIL.test(values.email)) errs.email = "Please enter a valid email address.";
     setErrors(errs);
     // As live, the message shows under the field without moving the focus.
     if (Object.keys(errs).length) return;
@@ -77,10 +79,10 @@ export function ECouponForm({ copy }: { copy: Copy }) {
       }
       if (json.fields) setErrors(json.fields);
       setStatus("error");
-      setMessage(json.error || "Something went wrong. Please try again.");
+      setMessage(json.error || NOT_SENT);
     } catch {
       setStatus("error");
-      setMessage("Something went wrong. Please try again.");
+      setMessage(NOT_SENT);
     }
   }
 
@@ -113,7 +115,7 @@ export function ECouponForm({ copy }: { copy: Copy }) {
         </div>
         <div>
           <label htmlFor="ecoupon-email" className={label}>{copy.emailLabel}</label>
-          <input id="ecoupon-email" name="email" type="email" autoComplete="email" maxLength={200} placeholder={copy.emailPlaceholder} className={input("email")} {...aria("email")} />
+          <input id="ecoupon-email" name="email" type="email" autoComplete="email" maxLength={200} aria-required="true" placeholder={copy.emailPlaceholder} className={input("email")} {...aria("email")} />
           {err("email")}
         </div>
         <div>

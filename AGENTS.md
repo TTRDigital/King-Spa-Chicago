@@ -11,7 +11,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 Next.js 16 (App Router, static export) + Sanity Studio embedded at `/cms`, Tailwind CSS v4, hosted on **SiteGround** as plain files. Rebuild of the WordPress + Elementor site at https://chi.kingspa.com, built by TTR Digital Marketing on the same architecture as the Beverly Hills Dental site.
 
-- **Same site, same URLs.** Every page, the blog post and the WordPress archive pages keep their addresses (`/pricing/`, `/massagetherapy/`, `/uncategorized/the-authentic-korean-spa-experience/`, `/author/ttr/` ...). Text, prices, titles, links and images are the old site's, as they were (the owner chose to keep them unchanged).
+- **Same site, same URLs.** Every page, the blog post and the WordPress archive pages keep their addresses (`/pricing/`, `/massagetherapy/`, `/uncategorized/the-authentic-korean-spa-experience/`, `/author/ttr/` ...). Text, prices, titles and images are the old site's, as they were (the owner chose to keep them unchanged). So are the links, except those that led nowhere or to the Virginia site.
 - **Content:** each page's built-in copy is in `lib/data/pages/*.ts` (site-wide: `lib/data/site.ts`, posts: `lib/data/posts.ts`, images with alt text: `lib/data/images.ts`). The Sanity schema, the seed script and the GROQ merge are all generated from those objects (`lib/cms/spec.ts`), so a field added to a page's data appears in /cms automatically. A field left empty in /cms keeps the built-in value.
 - **Design:** measured from the live pages at 1440px and 390px. Fonts as on the old site: Recoleta and Tang Garland (the same font files the old site served, self-hosted in `public/fonts/`), Mulish, Tienne and the page-specific Google fonts (self-hosted by next/font). Recoleta at weight 600+ renders in the browser's sans-serif on the old site (its bold file never loaded); that look is kept on purpose.
 - **Menu:** full menu from 1025px up (the old site's breakpoint), phone menu below.
@@ -20,7 +20,7 @@ Next.js 16 (App Router, static export) + Sanity Studio embedded at `/cms`, Tailw
 
 ## Old URLs (`public/.htaccess`)
 
-All page URLs are unchanged. The WordPress-only extras answer as follows: every image used on the old pages (`/wp-content/uploads/...`, any WordPress size) 301s to its new file under `/images/`; `?page_id=` / `?p=` / `?author=` / `?cat=` links 301 to their page; the WordPress sitemaps 301 to `/sitemap.xml`; the old site's test page `/e-coupon-staging/` 301s to `/e-coupon/`; `/wp-content/uploads/2026/05/counpon_chi.png` (the e-coupon image in e-mails already sent) is kept at its old address; WordPress-only paths (`/wp-admin/`, `/wp-json/`, `/wp-login.php`, `/xmlrpc.php`, feeds, theme/plugin files, unused media) answer **410 Gone**. Any other host name (the SiteGround temporary address, www.) and plain http 301 to `https://chi.kingspa.com`.
+All page URLs are unchanged. The WordPress-only extras answer as follows: every image used on the old pages (`/wp-content/uploads/...`, any WordPress size) 301s to its new file under `/images/`; `?page_id=` / `?p=` / `?author=` / `?cat=` links 301 to their page; the WordPress sitemaps 301 to `/sitemap.xml`; the old site's test page `/e-coupon-staging/` 301s to `/e-coupon/`; the addresses its buttons and footer used without a page behind them (`/day-pass`, `/treatments/` ...) 301 to the matching page; `/wp-content/uploads/2026/05/counpon_chi.png` (the e-coupon image in e-mails already sent) is kept at its old address; WordPress-only paths (`/wp-admin/`, `/wp-json/`, `/wp-login.php`, `/xmlrpc.php`, feeds, theme/plugin files, unused media) answer **410 Gone**. Any other host name (the SiteGround temporary address, www.) and plain http 301 to `https://chi.kingspa.com`.
 
 ## Setup
 
@@ -53,7 +53,17 @@ Repository **variables** (not secrets): `SANITY_PROJECT_ID` (optional override),
 
 ## The e-coupon form
 
-The sign-up on `/e-coupon/` ("Prefer Not to Download the App?") posts to `/api/lead.php`. Same fields as the old form: Name, Email, Number Of Visitors (required), Visiting Date. Client and server validation, a hidden honeypot field plus a timing check (dropped only when both say spam; one alone is delivered with a `suspected-spam` tag), a per-IP rate limit, UTM/gclid attribution. Payload: flat JSON with `name`, `first_name`, `last_name`, `email`, `number_of_visitors`, `visiting_date`, `tags` (`website-lead`, `e-coupon-45`), `spam_check`, `page_url`, `landing_page`, `referrer` and the UTM fields. The old WordPress form e-mailed the coupon itself; now a GoHighLevel automation on that webhook must send it. **Without a webhook configured the form accepts requests but does not forward them** (the PHP error log says so).
+The sign-up on `/e-coupon/` ("Prefer Not to Download the App?") posts to `/api/lead.php`. Same fields as the old form: Name, Email (required, the coupon goes there), Number Of Visitors (required), Visiting Date. Client and server validation, a hidden honeypot field plus a timing check (refused, with an error, only when both say spam; one alone is delivered with a `suspected-spam` tag), a per-IP rate limit, UTM/gclid attribution. Payload: flat JSON with `name`, `first_name`, `last_name`, `email`, `number_of_visitors`, `visiting_date`, `tags` (`website-lead`, `e-coupon-45`), `spam_check`, `page_url`, `landing_page`, `referrer` and the UTM fields. The old WordPress form e-mailed the coupon itself; now a GoHighLevel automation on that webhook must send it. **Without a webhook configured the guest is told that the request was not sent** (the server's log says why). The thank-you shows only when the webhook took the request.
+
+## On Vercel
+
+The same repository runs on Vercel (project `king-spa-chicago`) as a normal Next.js app; `next.config.ts` makes the static export only elsewhere.
+
+- **Old addresses:** `vercel.json` is written from `public/.htaccess` by `node scripts/vercel-config.mjs`. Run it after changing the redirects; the deploy workflow checks that both match. Vercel answers 308 instead of 301, and 404 instead of 410. The security headers of `.htaccess` are not on Vercel.
+- **Search engines:** every `*.vercel.app` address sends `noindex`; `chi.kingspa.com` does not.
+- **The form:** `/api/lead.php` is answered by `app/api/lead.php/route.vercel.ts` (`.vercelignore` leaves the PHP file out).
+- **Settings:** Project Settings > Environment Variables, **Production only**, then redeploy: `GHL_WEBHOOK_URL` (the e-coupon form's GoHighLevel inbound webhook, needed). Optional: `NEXT_PUBLIC_GTM_ID`, `NEXT_PUBLIC_GA_ID`, `NEXT_PUBLIC_GHL_CHAT_WIDGET_ID`; empty means off.
+- **Publishing in /cms** does not rebuild the site on Vercel yet: that needs a deploy hook in Vercel and a webhook in Sanity.
 
 ## Development
 
@@ -61,6 +71,7 @@ The sign-up on `/e-coupon/` ("Prefer Not to Download the App?") posts to `/api/l
 npm run dev        # local site
 npm run lint       # ESLint
 npm run typecheck  # TypeScript
+npm test           # the form, the forwarding and the links
 npm run build      # WebP copies + static export to out/
 ```
 
