@@ -88,7 +88,7 @@ export function ECouponForm({ copy }: { copy: Copy }) {
 
   if (status === "sent") {
     return (
-      <p role="status" className="mx-auto max-w-[925px] text-center font-sans text-[16px] leading-[24px] text-white">
+      <p role="status" ref={(el) => el?.scrollIntoView({ block: "center" })} className="mx-auto max-w-[925px] text-center font-sans text-[16px] leading-[24px] text-white">
         {copy.success}
       </p>
     );

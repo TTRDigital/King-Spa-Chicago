@@ -30,7 +30,7 @@ All page URLs are unchanged. The WordPress-only extras answer as follows: every 
 
 `npm run build` writes the whole site to `out/`: HTML pages, `_next/` scripts, `_img/` WebP photos, `api/lead.php` (the form) and `.htaccess`. Upload the **contents** of `out/` into the site's `public_html`.
 
-Automatic deploys (`.github/workflows/deploy-siteground.yml`) build and upload over FTPS on every push to this branch or `main`, when Sanity publishes, and from Actions > "Deploy to SiteGround" > Run workflow. Only changed files are uploaded. Until the FTP secrets exist the workflow only builds (the site zip is kept as a run artifact for 14 days).
+`.github/workflows/deploy-siteground.yml` builds and tests the site on every push to this branch or `main` and when Sanity publishes. It uploads over FTPS only when started by hand (Actions > "Deploy to SiteGround" > Run workflow), which replaces the site at SiteGround. Only changed files are uploaded. Until the FTP secrets exist a run by hand only builds, too (the site zip is kept as a run artifact for 14 days).
 
 | Secret | Value |
 |---|---|
@@ -40,7 +40,7 @@ Automatic deploys (`.github/workflows/deploy-siteground.yml`) build and upload o
 
 Repository **variables** (not secrets): `SANITY_PROJECT_ID` (optional override), `GHL_CHAT_WIDGET_ID` (shows the GoHighLevel chat, loaded after the first interaction or 4 s), `GA_ID`, `GTM_ID` (defaults to the old site's `GTM-MR3XHJK3`).
 
-**Publish → live:** in sanity.io/manage > API > Webhooks, add a webhook: URL `https://api.github.com/repos/TTRDigital/King-Spa-Chicago/dispatches`, method POST, triggers create/update/delete, projection `{"event_type": "sanity-publish"}`, headers `Authorization: Bearer <GitHub fine-grained token with Contents: read and write on this repo>` and `Accept: application/vnd.github+json`.
+**Publish → test build** (it doesn't upload: to put published changes on SiteGround, run the workflow by hand): in sanity.io/manage > API > Webhooks, add a webhook: URL `https://api.github.com/repos/TTRDigital/King-Spa-Chicago/dispatches`, method POST, triggers create/update/delete, projection `{"event_type": "sanity-publish"}`, headers `Authorization: Bearer <GitHub fine-grained token with Contents: read and write on this repo>` and `Accept: application/vnd.github+json`.
 
 ## The e-coupon form
 
