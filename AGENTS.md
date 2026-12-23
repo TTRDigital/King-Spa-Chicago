@@ -59,7 +59,7 @@ The sign-up on `/e-coupon/` ("Prefer Not to Download the App?") posts to `/api/l
 
 The same repository runs on Vercel (project `king-spa-chicago`) as a normal Next.js app; `next.config.ts` makes the static export only elsewhere.
 
-- **Old addresses:** `vercel.json` is written from `public/.htaccess` by `node scripts/vercel-config.mjs`. Run it after changing the redirects; the deploy workflow checks that both match. Vercel answers 308 instead of 301, and 404 instead of 410. The security headers of `.htaccess` are not on Vercel.
+- **Old addresses:** `vercel.json` is written from `public/.htaccess` by `node scripts/vercel-config.mjs`. Run it after changing the redirects; the deploy workflow checks that both match. Vercel answers 308 instead of 301, and 404 instead of 410 (WordPress query addresses such as `/?s=` show the home page). The security headers of `.htaccess` are not on Vercel.
 - **Search engines:** every `*.vercel.app` address sends `noindex`; `chi.kingspa.com` does not.
 - **The form:** `/api/lead.php` is answered by `app/api/lead.php/route.vercel.ts` (`.vercelignore` leaves the PHP file out).
 - **Settings:** Project Settings > Environment Variables, **Production only**, then redeploy: `GHL_WEBHOOK_URL` (the e-coupon form's GoHighLevel inbound webhook, needed). Optional: `NEXT_PUBLIC_GTM_ID`, `NEXT_PUBLIC_GA_ID`, `NEXT_PUBLIC_GHL_CHAT_WIDGET_ID`; empty means off.

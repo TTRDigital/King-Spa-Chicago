@@ -15,8 +15,8 @@ async function withWebhook(statuses: number[], run: (url: string, got: Record<st
   const server = createServer((req, res) => {
     let raw = "";
     req.on("data", (c) => (raw += c)).on("end", () => {
-      got.push(JSON.parse(raw));
-      res.writeHead(statuses[Math.min(got.length, statuses.length) - 1]).end("{}");
+      got.push(raw ? JSON.parse(raw) : {});
+      res.writeHead(statuses[Math.min(got.length, statuses.length) - 1], { Location: "/hook" }).end("{}");
     });
   }).listen(0, "127.0.0.1");
   await new Promise((r) => server.once("listening", r));
@@ -49,6 +49,11 @@ test("one retry after a server error, none after a refusal, and an error either 
   await withWebhook([500, 200], async (url, got) => {
     assert.equal((await handleLead(guest, { GHL_WEBHOOK_URL: url })).status, 200);
     assert.equal(got.length, 2);
+  });
+  // A moved address would be followed as an empty GET, whose 200 delivers nothing.
+  await withWebhook([302, 200], async (url, got) => {
+    assert.equal((await handleLead(guest, { GHL_WEBHOOK_URL: url })).status, 502);
+    assert.equal(got.length, 1);
   });
   await withWebhook([404], async (url, got) => {
     assert.deepEqual(await handleLead(guest, { GHL_WEBHOOK_URL: url }), { status: 502, body: { ok: false, error: NOT_SENT } });

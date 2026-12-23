@@ -145,13 +145,13 @@ for ($attempt = 0; $attempt < 2; $attempt++) {
         CURLOPT_RETURNTRANSFER => true,
         CURLOPT_TIMEOUT => 8,
     ]);
-    $res = curl_exec($ch);
+    curl_exec($ch);
     $status = (int) curl_getinfo($ch, CURLINFO_RESPONSE_CODE);
     curl_close($ch);
     if ($status >= 200 && $status < 300) {
         reply(200, ['ok' => true]);
     }
-    error_log("[lead] GoHighLevel webhook answered {$status}: " . substr((string) $res, 0, 300));
+    error_log("[lead] GoHighLevel webhook answered {$status}");
     if ($status !== 0 && $status !== 429 && $status < 500) break;
     usleep(600000);
 }

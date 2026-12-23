@@ -1,7 +1,8 @@
 // Writes /vercel.json from public/.htaccess, so old WordPress addresses forward on Vercel as they do on
 // SiteGround. Run it after changing public/.htaccess:  node scripts/vercel-config.mjs
 // `node scripts/vercel-config.mjs --check` (in the deploy workflow) fails when vercel.json is out of date.
-// Not carried over: addresses that answer 410 Gone on SiteGround answer 404 on Vercel.
+// Not carried over: addresses that answer 410 Gone on SiteGround answer 404 on Vercel, or show the home page
+// when they are only a query (/?s=, /?feed=).
 import { readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 

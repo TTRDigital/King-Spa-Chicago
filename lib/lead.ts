@@ -87,7 +87,7 @@ export async function handleLead(input: unknown, env: Record<string, string | un
     if (attempt) await new Promise((r) => setTimeout(r, 600));
     let status = 0;
     try {
-      const res = await fetch(webhook, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body, signal: AbortSignal.timeout(8000), cache: "no-store" });
+      const res = await fetch(webhook, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body, redirect: "manual", signal: AbortSignal.timeout(8000), cache: "no-store" });
       if (res.ok) return { status: 200, body: { ok: true } };
       status = res.status;
     } catch {
