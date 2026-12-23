@@ -6,8 +6,7 @@ export const contactPage = {
   banner: { korean: "연락처", title: "Contact Us" },
   name: "King Spa & Sauna",
   label: "CONTACT US",
-  /** The old page links the number as "http://+18479722540"; kept as it was. */
-  phone: { label: "(847) 972-2540", href: "http://+18479722540" },
+  phone: { label: "(847) 972-2540", href: "tel:+18479722540" },
   email: { label: "service@kingspa.com", href: "mailto:service@kingspa.com" },
   address: "809 Civic Center Dr. Niles, IL 60714",
   hoursLabel: "OPENING HOURS",

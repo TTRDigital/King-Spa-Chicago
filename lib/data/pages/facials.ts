@@ -215,6 +215,6 @@ export const facialsPage = {
   cta: {
     title: "Ready to Reveal Your Best Skin?",
     text: "Book your facial treatment when you visit King Spa & Sauna today.",
-    button: { label: "Get Your $45 Day Pass", href: "/day-pass" },
+    button: { label: "Get Your $45 Day Pass", href: "/e-coupon/" },
   },
 };

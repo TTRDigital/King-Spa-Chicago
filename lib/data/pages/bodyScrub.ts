@@ -154,6 +154,6 @@ export const bodyScrubPage = {
   cta: {
     heading: "Ready to Experience the Difference?",
     text: "Discover why the Korean Body Scrub has been a cornerstone of wellness for centuries—and why King Spa Chicago is the only place in the region to experience it authentically.",
-    button: { label: "VISIT King SPA", href: "https://virginia.kingspa.com/day-pass/" },
+    button: { label: "VISIT King SPA", href: "/e-coupon/" },
   },
 };
