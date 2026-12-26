@@ -2,7 +2,8 @@
 
 import { useEffect, useRef, useState } from "react";
 import "flatpickr/dist/flatpickr.css";
-import { ATTRIBUTION_STORAGE_KEY, NOT_SENT } from "@/lib/lead-options";
+import { ATTRIBUTION_STORAGE_KEY, NEEDS_SCRIPT, NOT_SENT, NOT_SENT_YET } from "@/lib/lead-options";
+import { takeOverForm } from "@/lib/early-form";
 import type { eCouponPage } from "@/lib/data/pages/eCoupon";
 
 type Copy = (typeof eCouponPage)["form"];
@@ -23,9 +24,11 @@ export function ECouponForm({ copy }: { copy: Copy }) {
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
   const [message, setMessage] = useState("");
   const mounted = useRef(0);
+  const formRef = useRef<HTMLFormElement>(null);
   const dateInput = useRef<HTMLInputElement>(null);
   useEffect(() => {
-    mounted.current = Date.now();
+    // Someone who began before the scripts came has been here since the page opened.
+    mounted.current = formRef.current && takeOverForm(formRef.current) ? Math.round(performance.timeOrigin) : Date.now();
     let picker: { destroy: () => void } | undefined;
     let cancelled = false;
     import("flatpickr").then(({ default: flatpickr }) => {
@@ -106,7 +109,15 @@ export function ECouponForm({ copy }: { copy: Copy }) {
   const aria = (f: Field) => ({ "aria-invalid": errors[f] ? true : undefined, "aria-describedby": errors[f] ? `ecoupon-${f}-error` : undefined });
 
   return (
-    <form onSubmit={onSubmit} className="mx-auto w-[70%]">
+    // method="post": should the browser ever send the form itself, nothing typed goes into the page's address.
+    // data-late: a press before the scripts are ready is held (lib/early-form.ts), and this is said if they take long.
+    <form ref={formRef} method="post" data-late={NOT_SENT_YET} onSubmit={onSubmit} className="mx-auto w-[70%]">
+      <noscript>
+        {/* A switched-off button first in the form: without scripts Enter does nothing, and the real button is hidden. */}
+        <button type="submit" disabled hidden />
+        <style>{"[data-late] [type=submit]{display:none}"}</style>
+        <p className="mb-[21px] text-center font-sans text-[15px] leading-[22px] text-[#ffd0d0]">{NEEDS_SCRIPT}</p>
+      </noscript>
       <div className="grid grid-cols-1 gap-x-[15px] gap-y-[21px] md:grid-cols-2 md:gap-y-[22px]">
         <div>
           <label htmlFor="ecoupon-name" className={label}>{copy.nameLabel}</label>
@@ -153,6 +164,8 @@ export function ECouponForm({ copy }: { copy: Copy }) {
         <button type="submit" disabled={status === "sending"} className="rounded-[7px] border border-transparent bg-rust px-[20px] py-[10px] font-sans text-[16px] leading-[24px] font-medium text-white disabled:opacity-70">
           {copy.button}
         </button>
+        {/* Written by the script in lib/early-form.ts, before React is there. */}
+        <p data-early-note="" role="status" className="font-sans text-[15px] leading-[22px] text-white [&:not(:empty)]:mt-[16px]" suppressHydrationWarning dangerouslySetInnerHTML={{ __html: "" }} />
       </div>
     </form>
   );
