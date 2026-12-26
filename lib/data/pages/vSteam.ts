@@ -10,7 +10,7 @@ export const vSteamPage = {
     subtitle: "Ancient Korean Healing for Feminine Wellness",
   },
   intro: {
-    image: images.vSteam,
+    image: images.vSteamRoom,
     label: "The Ritual",
     title: "A Centuries-Old Practice of Restoration",
     paragraphs: [

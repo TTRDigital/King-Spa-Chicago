@@ -16,7 +16,7 @@ export const mensBodyScrubPage = {
     ],
     quote: "\"I didn't know my skin could feel like this — like I shed an entire season.\"",
     closing: "",
-    image: images.massageRed,
+    image: images.scrubTable,
   },
   rituals: {
     eyebrow: "- Women's Body Scrubs -",

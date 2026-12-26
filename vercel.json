@@ -915,27 +915,27 @@
     },
     {
       "source": "/wp-content/uploads/2025/12/DSC07318:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).webp",
-      "destination": "/images/treatments/mens-body-scrub.webp",
+      "destination": "/images/facility/showers.webp",
       "permanent": true
     },
     {
       "source": "/wp-content/uploads/2025/12/Gallery-4:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
-      "destination": "/images/facility/lounge-red-chairs.jpg",
+      "destination": "/images/facility/lounge.jpg",
       "permanent": true
     },
     {
       "source": "/wp-content/uploads/2025/12/Gold-Sauna-Inside:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
-      "destination": "/images/saunas/gold-sauna-inside.png",
+      "destination": "/images/saunas/gold-pyramid-inside.jpg",
       "permanent": true
     },
     {
       "source": "/wp-content/uploads/2025/12/Group-1597881732-2:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
-      "destination": "/images/treatments/body-scrub-back-red.png",
+      "destination": "/images/treatments/scrub-table-red.jpg",
       "permanent": true
     },
     {
       "source": "/wp-content/uploads/2025/12/Group-1597883733:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
-      "destination": "/images/facility/fire-sudatorium-lounge-arch.png",
+      "destination": "/images/saunas/fire-sudatorium-arch.webp",
       "permanent": true
     },
     {
@@ -955,7 +955,7 @@
     },
     {
       "source": "/wp-content/uploads/2025/12/King-Spa-Sauna-Background:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
-      "destination": "/images/treatments/card-body-scrub.png",
+      "destination": "/images/treatments/scrub-table.jpg",
       "permanent": true
     },
     {
@@ -965,7 +965,7 @@
     },
     {
       "source": "/wp-content/uploads/2025/12/King-Spa-Sauna-Background-2:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
-      "destination": "/images/treatments/card-v-steam.png",
+      "destination": "/images/treatments/v-steam-chairs.jpg",
       "permanent": true
     },
     {
@@ -1019,11 +1019,6 @@
       "permanent": true
     },
     {
-      "source": "/wp-content/uploads/2025/12/Steam-Room-Image:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).webp",
-      "destination": "/images/facility/steam-room.webp",
-      "permanent": true
-    },
-    {
       "source": "/wp-content/uploads/2025/12/Subtract:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).svg",
       "destination": "/images/brand/lion-mane-accent.svg",
       "permanent": true
@@ -1045,7 +1040,7 @@
     },
     {
       "source": "/wp-content/uploads/2025/12/facilities_1:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
-      "destination": "/images/gallery/lounge-fire-sudatorium.jpg",
+      "destination": "/images/gallery/lounge-buddha.jpg",
       "permanent": true
     },
     {
@@ -1120,7 +1115,7 @@
     },
     {
       "source": "/wp-content/uploads/2026/01/Group-1597883733-1:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
-      "destination": "/images/facility/fire-sudatorium-lounge-arch.png",
+      "destination": "/images/saunas/fire-sudatorium-arch.webp",
       "permanent": true
     },
     {
@@ -1165,7 +1160,7 @@
     },
     {
       "source": "/wp-content/uploads/2026/01/Rectangle-161124872-7:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
-      "destination": "/images/saunas/card-fire-sudatorium.png",
+      "destination": "/images/saunas/fire-sudatorium-front.jpg",
       "permanent": true
     },
     {
@@ -1195,7 +1190,7 @@
     },
     {
       "source": "/wp-content/uploads/2026/01/fire-1:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
-      "destination": "/images/saunas/fire-sudatorium.jpg",
+      "destination": "/images/saunas/fire-sudatorium-front.jpg",
       "permanent": true
     },
     {
@@ -1205,7 +1200,7 @@
     },
     {
       "source": "/wp-content/uploads/2026/01/image-spa-:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
-      "destination": "/images/treatments/exfoliating-mitt.png",
+      "destination": "/images/facility/hot-tubs.jpg",
       "permanent": true
     },
     {
@@ -1235,7 +1230,7 @@
     },
     {
       "source": "/wp-content/uploads/2026/02/DSC04968:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).jpg",
-      "destination": "/images/treatments/v-steam-herb-treatment.jpg",
+      "destination": "/images/treatments/v-steam-room.jpg",
       "permanent": true
     },
     {
@@ -1365,12 +1360,12 @@
     },
     {
       "source": "/wp-content/uploads/2026/03/Group-1597881732-scaled-1:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
-      "destination": "/images/treatments/body-scrub-back-red-wide.png",
+      "destination": "/images/treatments/scrub-table-red.jpg",
       "permanent": true
     },
     {
       "source": "/wp-content/uploads/2026/03/Group-1597881734-scaled-1:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
-      "destination": "/images/treatments/pricing-v-steam-bg.png",
+      "destination": "/images/treatments/v-steam-chairs-red.jpg",
       "permanent": true
     },
     {
@@ -1380,12 +1375,12 @@
     },
     {
       "source": "/wp-content/uploads/2026/03/V-steam1-scaled-1:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
-      "destination": "/images/treatments/foot-massage-red.png",
+      "destination": "/images/treatments/massage-bed-red.jpg",
       "permanent": true
     },
     {
       "source": "/wp-content/uploads/2026/04/1776172152757:size((?:-scaled)?(?:-e\\d+)?(?:-\\d+x\\d+)?).png",
-      "destination": "/images/blog/authentic-korean-spa-experience.png",
+      "destination": "/images/promo/heated-therapy-room.jpg",
       "permanent": true
     },
     {

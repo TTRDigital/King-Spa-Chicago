@@ -15,7 +15,7 @@ export const bodyScrubPage = {
   whatIs: {
     heading: "What Is a Korean Body Scrub?",
     text: "A Korean Body Scrub, or *seshin*, is a traditional full-body exfoliation performed in authentic Korean bathhouses. After soaking in our therapeutic hot tubs to soften the skin, a trained attendant uses textured mitts to vigorously remove dead skin cells and impurities—revealing remarkably smooth, glowing skin underneath. This thorough treatment also boosts circulation and helps your skin better absorb moisturizers long after you leave.",
-    image: images.imageSpa,
+    image: images.hotTubs,
   },
   explore: {
     heading: "Explore Our Body Scrub Treatments",
@@ -29,7 +29,7 @@ export const bodyScrubPage = {
           { title: "Marine Algae Body Scrub", text: "Our most complete 90-minute ritual pairs a full Korean Body Scrub with a marine algae wrap, scalp treatment, body oil, and a finishing facial mask for total head-to-toe renewal." },
         ],
         button: { label: "Explore Women’s Body Scrubs", href: "/body-scrub/womens-body-scrubs/" },
-        image: images.scrubMittLeg,
+        image: images.towels,
       },
       {
         label: "Men's Body Scrub",
@@ -39,7 +39,7 @@ export const bodyScrubPage = {
           { title: "CBD Oil Body Scrub", text: "A 90-minute experience pairing deep exfoliation with CBD oil therapy to ease muscle tension and restore the body." },
         ],
         button: { label: "Explore Men's Body Scrubs", href: "/body-scrub/mens-body-scrubs/" },
-        image: images.mensBodyScrub,
+        image: images.showers,
       },
     ],
   },

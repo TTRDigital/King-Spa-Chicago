@@ -23,8 +23,8 @@ export const pricingPage = {
     ],
   },
   bodyScrub: {
-    image: images.scrubBackRedWide,
-    imageMobile: images.scrubBackRed,
+    image: images.scrubTableRed,
+    imageMobile: images.scrubTableRed,
     heading: "Korean Body Scrub Treatments:",
     subheading: "Deep Exfoliation for Radiant Skin",
     text: "Our signature Korean Body Scrub is a traditional exfoliation ritual passed down through generations. Using time-honored techniques, our therapists gently remove layers of dead skin to reveal softer, smoother skin beneath. The treatment also helps unclog pores, improve circulation, and support your skin’s natural renewal process—leaving you feeling refreshed from head to toe.",
@@ -51,7 +51,7 @@ export const pricingPage = {
     ],
   },
   massage: {
-    image: images.massageRed,
+    image: images.massageBedRed,
     heading: "Massage Treatments:",
     subheading: "Relieve Tension & Restore Balance",
     text: "Melt away stress and tension with our therapeutic massage treatments. From Swedish and acupressure techniques to hot stone and CBD oil therapy, our skilled therapists customize each session to target sore muscles, improve circulation, and restore your body’s natural balance. Walk out feeling lighter, looser, and completely renewed.",
@@ -116,7 +116,7 @@ export const pricingPage = {
     ],
   },
   vSteam: {
-    image: images.pricingVSteamBg,
+    image: images.vSteamChairsRed,
     heading: "V-Steam Treatments:",
     subheading: "Herbal Therapy for Women’s Wellness",
     text: "Support women’s wellness with vaginal steam therapy, an herbal treatment that promotes circulation, vaginal tone, and menstrual cycle balance. This holistic healing experience enhances relaxation and overall feminine health.",
@@ -130,7 +130,7 @@ export const pricingPage = {
   },
   /** Last section, after V-Steam: the gift card pickup rules on the V-Steam photo card (**bold** as on live). */
   giftCardPickup: {
-    image: images.pricingVSteamBg,
+    image: images.vSteamChairsRed,
     heading: "IMPORTANT: GIFT CARD PICKUP REQUIREMENTS",
     paragraphs: [
       "The name and address on the ID presented at pickup must match the billing or shipping address listed on the order.",

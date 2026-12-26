@@ -20,7 +20,7 @@ export function BlogView({ data, posts }: { data: typeof blogPage; posts: Post[]
             const { date, time } = postDate(p.date);
             return (
               <article key={p.slug} className="relative flex flex-col overflow-hidden rounded-[11px] border border-[#c0c0c0] bg-white">
-                {/* As on the old site: the box is 50% (phones) / 80% of its width tall; the photo fills its height, centered, scaled 1.01. */}
+                {/* As on the old site: the box is 50% (phones) / 80% of its width tall; the photo fills its height, centered, scaled 1.01 (a photo less wide than the box fills its width too). */}
                 <Link href={href} className="relative block h-0 overflow-hidden pb-[50%] md:pb-[80%]" tabIndex={-1} aria-hidden="true">
                   <Image
                     src={p.image.src}
@@ -28,7 +28,7 @@ export function BlogView({ data, posts }: { data: typeof blogPage; posts: Post[]
                     width={p.image.width}
                     height={p.image.height}
                     sizes="(max-width: 767px) 150vw, (max-width: 1024px) 102vw, (max-width: 1440px) 61vw, 1131px"
-                    className="absolute top-1/2 left-1/2 h-full w-auto max-w-none"
+                    className="absolute top-1/2 left-1/2 h-full w-auto max-w-none min-w-full object-cover"
                     style={{ transform: "translate(-50%, -50%) scale(1.01)" }}
                     {...(i === 0 ? { priority: true, fetchPriority: "high" as const } : {})}
                   />
