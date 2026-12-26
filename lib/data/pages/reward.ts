@@ -1,6 +1,7 @@
 /*
  * Rewards (/reward/): built-in content, copied from chi.kingspa.com/reward/ as it is
- * (including its First-Time Guide banner and the unfinished last sentence of the terms).
+ * (including its First-Time Guide banner and the unfinished last sentence of the terms),
+ * without the welcome points for new members: that offer has ended.
  * Edited in /cms > Pages > Rewards.
  */
 import { images } from "../images.ts";
@@ -21,9 +22,8 @@ export const rewardPage = {
     heading: "Rewards Program Works",
     steps: [
       { number: "01", icon: images.downloadAppIcon, title: "Download the App", text: "Available free on the App Store and Google Play. Create your account and your membership activates immediately." },
-      { number: "02", icon: images.iconWelcome, title: "Earn 50 Welcome Points", text: "Your 50-point signup bonus is credited on your very first visit after downloading the app. A warm welcome from King Spa." },
-      { number: "03", icon: images.iconEarnPoints, title: "Earn $1 ＝ 1 Point", text: "Every dollar spent on admission, food, and spa services earns one point. Points exclude taxes, tips, and Groupon passes." },
-      { number: "04", icon: images.iconRedeem, title: "Redeem for Free Entry", text: "Accumulate 500 points and redeem them for complimentary admission. Your wellness ritual, on the house." },
+      { number: "02", icon: images.iconEarnPoints, title: "Earn $1 ＝ 1 Point", text: "Every dollar spent on admission, food, and spa services earns one point. Points exclude taxes, tips, and Groupon passes." },
+      { number: "03", icon: images.iconRedeem, title: "Redeem for Free Entry", text: "Accumulate 500 points and redeem them for complimentary admission. Your wellness ritual, on the house." },
     ],
   },
   benefits: {
@@ -50,13 +50,11 @@ export const rewardPage = {
       "$1 spent on admission, food, or services = 1 point earned",
       "Points are earned at check-out; taxes and tips excluded",
       "Groupon passes are not eligible for point accrual",
-      "50 bonus points credited on your first visit after sign-up",
       "500 points = complimentary admission (subject to change)",
     ],
     stats: [
       { value: "500", label: "Points for Free Admission" },
       { value: "$45", label: "App Exclusive Entry Price" },
-      { value: "50", label: "Bonus Points on First Visit" },
     ],
   },
   terms: {

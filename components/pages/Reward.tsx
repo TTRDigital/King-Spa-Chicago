@@ -39,7 +39,7 @@ export function RewardView({ data }: { data: typeof rewardPage }) {
           <h2 className="font-tang text-[24px] leading-[24px] font-semibold text-rust md:text-[42px] md:leading-[42px]">{how.eyebrow}</h2>
           <h2 className="mt-[15px] font-tang text-[22px] leading-[22px] font-semibold text-rust md:text-[42px] md:leading-[42px]">{how.heading}</h2>
         </div>
-        <div className="mx-auto mt-[49px] grid max-w-[1400px] grid-cols-1 gap-[20px] px-[10px] md:mt-[59px] md:grid-cols-4 md:px-[20px]">
+        <div className="mx-auto mt-[49px] grid max-w-[1400px] grid-cols-1 gap-[20px] px-[10px] md:mt-[59px] md:grid-cols-3 md:px-[20px]">
           {how.steps.map((s, i) => {
             const dark = i === 0;
             return (
@@ -47,7 +47,7 @@ export function RewardView({ data }: { data: typeof rewardPage }) {
                 {/* On narrow cards the number and icon shrink to fit, as on live. */}
                 <div className="flex items-start justify-between gap-[20px]">
                   <h2 className={`min-w-0 font-recoleta text-[64px] leading-[64px] font-medium ${dark ? "text-white" : "text-[#ae5450]"}`}>{s.number}</h2>
-                  <Image src={s.icon.src} alt={s.icon.alt} width={s.icon.width} height={s.icon.height} sizes="52px" className={`h-auto min-w-0 ${i === 3 ? "w-[44px]" : "w-[52px]"}`} />
+                  <Image src={s.icon.src} alt={s.icon.alt} width={s.icon.width} height={s.icon.height} sizes="52px" className={`h-auto min-w-0 ${i === how.steps.length - 1 ? "w-[44px]" : "w-[52px]"}`} />
                 </div>
                 <h2 className={`mt-[20px] font-recoleta text-[24px] leading-[24px] font-medium ${dark ? "text-white" : "text-[#ae5450]"}`}>{s.title}</h2>
                 <div className={`mt-[20px] ${body18} ${dark ? "text-white" : "text-[#1a1a1a]"}`}>{s.text}</div>
