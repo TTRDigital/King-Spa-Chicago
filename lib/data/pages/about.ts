@@ -29,7 +29,7 @@ export const aboutPage = {
       { image: images.aboutBulgama, caption: "Bul Ga Ma Room" },
       { image: images.saltRoom, caption: "Salt Room" },
       { image: images.baseRock, caption: "Base Rock Sauna" },
-      { image: images.aboutFire, caption: "Fire Sudatorium" },
+      { image: images.sudatoriumFront, caption: "Fire Sudatorium" },
       { image: images.aboutCharcoal, caption: "Charcoal Room" },
       { image: images.aboutAmethyst, caption: "Amethyst + Hinoki" },
       { image: images.aboutPyramid, caption: "Gold Pyramid Sauna" },

@@ -13,7 +13,7 @@ export const posts = [
     date: "2026-04-14T13:04:37",
     authorSlug: "ttr",
     authorName: "TTR",
-    image: images.blogBanner,
+    image: images.heatedTherapyRoom,
     excerpt: "## The Authentic Korean Spa Experience ### Introduction The Korean spa, known as “jjimjilbang,” offers a unique blend of relaxation, wellness, and social interaction. Originating in Korea, these spas provide a variety of treatments and facilities designed to rejuvenate both body and mind. This article delves into what makes the authentic Korean spa experience special, […]",
     body: [
       "## The Authentic Korean Spa Experience",

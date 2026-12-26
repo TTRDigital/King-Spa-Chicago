@@ -18,7 +18,7 @@ export const fallSalePage = {
       { image: images.heatedTherapyRoom, caption: "Heated therapy room" },
       { image: images.restaurant, caption: "Restaurant" },
       { image: images.baseRock, caption: "Baserock sauna" },
-      { image: images.goldSaunaInside, caption: "Gold sauna" },
+      { image: images.pyramidInside, caption: "Gold sauna" },
     ],
   },
   visit: {
