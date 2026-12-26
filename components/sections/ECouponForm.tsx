@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import "flatpickr/dist/flatpickr.css";
 import { ATTRIBUTION_STORAGE_KEY, NEEDS_SCRIPT, NOT_SENT, NOT_SENT_YET } from "@/lib/lead-options";
 import { takeOverForm } from "@/lib/early-form";
+import { isoDate } from "@/lib/visit-date";
 import type { eCouponPage } from "@/lib/data/pages/eCoupon";
 
 type Copy = (typeof eCouponPage)["form"];
@@ -17,7 +18,8 @@ const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
  * Number Of Visitors *, Visiting Date). Posts JSON to /api/lead.php (on Vercel
  * app/api/lead.php), which forwards it to GoHighLevel; GoHighLevel sends the
  * coupon email, so an address is needed. The thank-you shows only when that worked. The date
- * field opens the same Flatpickr calendar as live (Monday first, d/m/Y).
+ * field opens the same Flatpickr calendar as live (Monday first), but shows and reads the month first, as guests write
+ * it in the US; live has the plugin's d/m/Y. It is sent as year-month-day (lib/visit-date.ts).
  */
 export function ECouponForm({ copy }: { copy: Copy }) {
   const [errors, setErrors] = useState<Errors>({});
@@ -32,7 +34,9 @@ export function ECouponForm({ copy }: { copy: Copy }) {
     let picker: { destroy: () => void } | undefined;
     let cancelled = false;
     import("flatpickr").then(({ default: flatpickr }) => {
-      if (!cancelled && dateInput.current) picker = flatpickr(dateInput.current, { dateFormat: "d/m/Y", disableMobile: true, locale: { firstDayOfWeek: 1 } });
+      // parseDate reads what was typed before the calendar came. What it can't read stays in the box as typed.
+      const parseDate = (text: string) => new Date(isoDate(text) ? `${isoDate(text)}T00:00` : NaN);
+      if (!cancelled && dateInput.current) picker = flatpickr(dateInput.current, { dateFormat: "m/d/Y", parseDate, disableMobile: true, locale: { firstDayOfWeek: 1 } });
     });
     return () => {
       cancelled = true;
@@ -44,7 +48,7 @@ export function ECouponForm({ copy }: { copy: Copy }) {
     e.preventDefault();
     const fd = new FormData(e.currentTarget);
     const get = (k: string) => String(fd.get(k) ?? "").trim();
-    const values = { name: get("name"), email: get("email"), visitors: get("visitors"), visit_date: get("visit_date") };
+    const values = { name: get("name"), email: get("email"), visitors: get("visitors"), visit_date: isoDate(get("visit_date")) || get("visit_date") };
     const errs: Errors = {};
     if (!values.visitors) errs.visitors = "This field is required";
     else if (!/^[1-9]\d{0,2}$/.test(values.visitors)) errs.visitors = "Please enter a valid number.";

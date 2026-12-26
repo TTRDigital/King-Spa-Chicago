@@ -6,7 +6,7 @@ import test from "node:test";
 import { NOT_SENT } from "./lead-options.ts";
 import { handleLead, sameSite, tooMany } from "./lead.ts";
 
-const guest = { form: "e-coupon", name: "Test Guest Smith", email: "guest@example.com", visitors: 2, visit_date: "05/01/2027", website_url: "", elapsed_ms: 9000, page_url: "https://chi.kingspa.com/e-coupon/", utm_source: "gbp" };
+const guest = { form: "e-coupon", name: "Test Guest Smith", email: "guest@example.com", visitors: 2, visit_date: "2027-01-05", website_url: "", elapsed_ms: 9000, page_url: "https://chi.kingspa.com/e-coupon/", utm_source: "gbp" };
 console.error = () => {};
 
 /** A stand-in webhook that answers with the given statuses in turn. */
@@ -40,7 +40,7 @@ test("a sign-up reaches the webhook with the fields the automation reads", () =>
     assert.ok(Date.parse(String(submitted_at)));
     assert.deepEqual(rest, {
       source: "Website e-coupon form", form: "e-coupon", name: "Test Guest Smith", first_name: "Test", last_name: "Guest Smith", email: "guest@example.com",
-      number_of_visitors: 2, visiting_date: "05/01/2027", tags: ["website-lead", "e-coupon-45"], spam_check: "ok", page_url: "https://chi.kingspa.com/e-coupon/",
+      number_of_visitors: 2, visiting_date: "2027-01-05", tags: ["website-lead", "e-coupon-45"], spam_check: "ok", page_url: "https://chi.kingspa.com/e-coupon/",
       landing_page: "", referrer: "", utm_source: "gbp", utm_medium: "", utm_campaign: "", utm_term: "", utm_content: "", gclid: "", fbclid: "",
     });
   }));
