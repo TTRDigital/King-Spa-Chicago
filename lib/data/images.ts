@@ -63,7 +63,7 @@ export const images = {
   aboutPyramid: { src: "/images/saunas/gold-pyramid.jpg", alt: "Gold Pyramid Sauna entrance", width: 1170, height: 700 },
   saltRoom: { src: "/images/saunas/salt-room.jpg", alt: "Salt Sauna", width: 1170, height: 700 },
   charcoalRoom: { src: "/images/saunas/charcoal-room-shelves.jpg", alt: "Charcoal Room", width: 1170, height: 700 },
-  vSteamRoom: { src: "/images/treatments/v-steam-room.jpg", alt: "Rows of wooden V-Steam chairs in a granite-walled room", width: 1080, height: 558 },
+  vSteamRoom: { src: "/images/treatments/v-steam-room.jpg", alt: "Wooden V-Steam chairs along the walls of a granite-lined room", width: 1080, height: 558 },
   fireSudatorium: { src: "/images/saunas/fire-sudatorium-guests.jpg", alt: "Fire Sudatorium", width: 1170, height: 700 },
   rewardsApp: { src: "/images/rewards/rewards-app-qr-codes.png", alt: "Phone showing QR codes to download the KingSpa Rewards app on the App Store and Google Play", width: 489, height: 571 },
   iceRoom: { src: "/images/saunas/ice-room-guests.jpg", alt: "Ice Room", width: 1170, height: 700 },
