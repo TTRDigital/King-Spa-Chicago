@@ -177,6 +177,14 @@ ErrorDocument 404 /404.html
   # The old site's test copy of the e-coupon page -> the e-coupon page.
   RewriteRule ^e-coupon-staging/?$ https://%{HTTP_HOST}/e-coupon/ [R=301,L,NC]
 
+  # Addresses that were already broken on the WordPress site, which its own buttons and footer used.
+  RewriteRule ^about-us/?$ https://%{HTTP_HOST}/about/ [R=301,L,NC]
+  RewriteRule ^day-pass/?$ https://%{HTTP_HOST}/e-coupon/ [R=301,L,NC]
+  RewriteRule ^e-coupon-page/?$ https://%{HTTP_HOST}/e-coupon/ [R=301,L,NC]
+  RewriteRule ^explore/?$ https://%{HTTP_HOST}/sauna-healing-rooms/ [R=301,L,NC]
+  RewriteRule ^massage/?$ https://%{HTTP_HOST}/massagetherapy/ [R=301,L,NC]
+  RewriteRule ^treatments/?$ https://%{HTTP_HOST}/pricing/ [R=301,L,NC]
+
   # WordPress sitemaps -> the new sitemap.
   RewriteRule ^(?:sitemap_index|wp-sitemap(?:-[a-z0-9_-]+)?)\.xml$ https://%{HTTP_HOST}/sitemap.xml [R=301,L,NC]
   # WordPress-only paths that no longer exist: 410 Gone, so search engines drop them.

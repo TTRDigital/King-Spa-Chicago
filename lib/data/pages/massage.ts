@@ -169,6 +169,6 @@ export const massagePage = {
   cta: {
     title: "Ready to Restore With a Massage?",
     text: "Book your massage treatment when you visit King Spa & Sauna today.",
-    button: { label: "Get Your $45 Day Pass", href: "/e-coupon-page/" },
+    button: { label: "Get Your $45 Day Pass", href: "/e-coupon/" },
   },
 };

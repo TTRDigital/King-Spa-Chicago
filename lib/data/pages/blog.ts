@@ -28,7 +28,7 @@ export const blogPage = {
     cta: {
       heading: "Visit King Spa – It’s Good For Your Health",
       text: "Experience the rejuvenation of Korean wellness at King Spa. Plan your visit today and discover why we’re the ultimate day spa in Virginia for relaxation and healing.",
-      button: { label: "Book Your Spa Experience", href: "https://virginia.kingspa.com/day-pass/" },
+      button: { label: "Book Your Spa Experience", href: "/e-coupon/" },
     },
     relatedHeading: "Explore Related Articles",
     viewAll: { label: "View All", href: "/blog/" },

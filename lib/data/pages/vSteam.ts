@@ -250,9 +250,9 @@ export const vSteamPage = {
   cta: {
     title: "Ready to Experience V-Steam?",
     text: "Book your session when you visit King Spa & Sauna Chicago.",
-    button: { label: "Get Your $45 Day Pass", href: "/day-pass" },
+    button: { label: "Get Your $45 Day Pass", href: "/e-coupon/" },
     links: [
-      { label: "Massage Menu", href: "/massage" },
+      { label: "Massage Menu", href: "/massagetherapy/" },
       { label: "Facial Treatments", href: "/facials" },
       { label: "Korean Body Scrub", href: "/body-scrub" },
     ],

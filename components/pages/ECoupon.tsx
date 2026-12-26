@@ -1,6 +1,7 @@
 import Image from "next/image";
 import type { eCouponPage } from "@/lib/data/pages/eCoupon";
 import { getSettings } from "@/lib/content";
+import { EARLY_FORM_SCRIPT } from "@/lib/early-form";
 import { Reviews } from "@/components/ui/Reviews";
 import { ECouponForm } from "@/components/sections/ECouponForm";
 import { LocationHours } from "@/components/sections/LocationHours";
@@ -53,6 +54,8 @@ export async function ECouponView({ data }: { data: typeof eCouponPage }) {
   const { banner, apps, intro, howTo, form, terms, expect, dayPass, reviews, location } = data;
   return (
     <>
+      {/* Before the form: holds a press on its button that comes before the page's scripts are ready. */}
+      <script dangerouslySetInnerHTML={{ __html: EARLY_FORM_SCRIPT }} />
       {/* Banner: heading, line and the two store buttons, 244px above and below from 768px (150px on phones). */}
       <section className="banner-red flex flex-col gap-[20px] bg-cover bg-left-top py-[150px] text-center text-white md:py-[244px]">
         <h2 className="font-recoleta text-[32px] leading-[36.8px] font-medium md:text-[48px] md:leading-[55.2px] lg:text-[60px] lg:leading-[69px]">{banner.heading}</h2>

@@ -1,7 +1,7 @@
 /*
  * Site-wide content: header menu, footer, contact details, popups and the
- * third-party widgets the old site used. Copied from chi.kingspa.com as it is
- * (including the footer phone link, which dials 703-957-3010 on the old site).
+ * third-party widgets the old site used. Copied from chi.kingspa.com, except
+ * the links that lead nowhere there (footer headings and phone number).
  * Edited in /cms > Site settings.
  */
 import { images } from "./images.ts";
@@ -49,16 +49,16 @@ export const siteSettings = {
       { label: "Youtube", href: "https://www.youtube.com/@kingspa3317" },
     ],
     columns: [
-      { heading: "ABOUT", headingHref: "/about-us/", links: [
+      { heading: "ABOUT", headingHref: "/about/", links: [
         { label: "(847) 972-2540", href: "tel:8479722540" },
         { label: "Contact Us", href: "/contact/" },
       ] },
-      { heading: "EXPLORE", headingHref: "/explore/", links: [
+      { heading: "EXPLORE", headingHref: "/sauna-healing-rooms/", links: [
         { label: "First time guide", href: "/first-time-guide/" },
         { label: "Sauna Healing", href: "/sauna-healing-rooms/" },
         { label: "Blogs", href: "/blog/" },
       ] },
-      { heading: "TREATMENTS", headingHref: "/treatments/", links: [
+      { heading: "TREATMENTS", headingHref: "/pricing/", links: [
         { label: "Facial", href: "/facials/" },
         { label: "Massage Therapy", href: "/massagetherapy/" },
         { label: "Body Scrubs", href: "/body-scrub/" },
@@ -67,10 +67,10 @@ export const siteSettings = {
     ],
     openingHoursToggle: "OPENING HOURS",
     hoursHeading: "HOURS",
-    hoursHeadingHref: "/treatments/",
+    hoursHeadingHref: "/contact/",
     hours: "Everyday 24/7",
     addressHeading: "ADDRESS",
-    addressHeadingHref: "/treatments/",
+    addressHeadingHref: "/contact/",
     address: "809 Civic Center Dr. Niles, IL 60714",
     /** Above the copyright, as on live: the gift card pickup rules (**bold** as there). The first line is the heading, in bold. */
     giftCardPickup: [

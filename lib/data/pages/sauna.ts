@@ -205,6 +205,6 @@ export const saunaPage = {
   cta: {
     title: "Ready to Relax?",
     text: "Experience the ancient tradition of Korean wellness.",
-    button: { label: "Get Your $45 E-Coupon", href: "/e-coupon-page/" },
+    button: { label: "Get Your $45 E-Coupon", href: "/e-coupon/" },
   },
 };

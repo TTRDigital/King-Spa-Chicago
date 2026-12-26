@@ -1,6 +1,7 @@
 <?php
 /*
  * E-coupon form handler for SiteGround (the static site has no Node server).
+ * On Vercel lib/lead.ts does the same: keep them in sync.
  * Validates the request like the form does, filters spam and posts it as flat
  * JSON to the GoHighLevel inbound webhook, where an automation sends the
  * $45 e-coupon e-mail (the old WordPress form did that itself).
@@ -9,8 +10,8 @@
  * folder; blocked from the web by .htaccess), returning
  *   ['webhook_url' => 'https://services.leadconnectorhq.com/hooks/...']
  * The deploy workflow writes it when the GHL_WEBHOOK_URL secret is set.
- * Until then, requests are accepted (the visitor sees the confirmation) but
- * NOT forwarded anywhere, and the server error log says so.
+ * Until then the visitor is told that the request was not sent, and the
+ * server error log says why.
  */
 
 header('Content-Type: application/json; charset=utf-8');
@@ -74,19 +75,22 @@ $lead = [
 $errors = [];
 if ($lead['visitors'] === '') $errors['visitors'] = 'This field is required';
 elseif (!preg_match('/^[1-9]\d{0,3}$/', $lead['visitors'])) $errors['visitors'] = 'Please enter a valid number.';
-if ($lead['email'] !== '' && !filter_var($lead['email'], FILTER_VALIDATE_EMAIL)) $errors['email'] = 'Please enter a valid email address.';
+// The coupon can only go out by e-mail, so a sign-up without an address could never be answered.
+if ($lead['email'] === '') $errors['email'] = 'This field is required';
+elseif (!filter_var($lead['email'], FILTER_VALIDATE_EMAIL)) $errors['email'] = 'Please enter a valid email address.';
 if ($errors) {
     reply(422, ['ok' => false, 'error' => 'Please check the form.', 'fields' => $errors]);
 }
 
-// Spam: drop only when both signals agree (hidden field filled AND sent faster
+// Spam: refuse only when both signals agree (hidden field filled AND sent faster
 // than a person can type). One signal alone can be autofill or a fast typist,
 // so that request is delivered with a "suspected-spam" tag.
 $trapFilled = text($in, 'website_url', 200) !== '';
 $elapsed = is_int($in['elapsed_ms'] ?? null) ? $in['elapsed_ms'] : null;
 $tooFast = $elapsed !== null && $elapsed < 2500; // MIN_FILL_MS in lib/lead-options.ts
+$notSent = 'Sorry, your request was not sent. Please try again later or call (847) 972-2540.';
 if ($trapFilled && $tooFast) {
-    reply(200, ['ok' => true]);
+    reply(400, ['ok' => false, 'error' => $notSent]);
 }
 $spamCheck = $trapFilled ? 'suspect: hidden field filled' : ($tooFast ? "suspect: sent in {$elapsed} ms" : 'ok');
 
@@ -100,13 +104,13 @@ foreach ([dirname(__DIR__, 2) . '/lead-config.php', __DIR__ . '/lead-config.php'
 }
 $webhook = trim((string) ($config['webhook_url'] ?? ''), " \t\n\r\0\x0B\"'");
 if ($webhook === '') {
-    error_log('[lead] No GoHighLevel webhook configured (lead-config.php): request accepted but NOT sent.');
-    reply(200, ['ok' => true, 'delivered' => false]);
+    error_log('[lead] No GoHighLevel webhook configured (lead-config.php): the request was NOT sent.');
+    reply(503, ['ok' => false, 'error' => $notSent]);
 }
 // https only; plain http is allowed for a local test webhook (localhost).
 if (!preg_match('#^https://#', $webhook) && !preg_match('#^http://(localhost|127\.0\.0\.1)(:\d+)?/#', $webhook)) {
-    error_log('[lead] GoHighLevel webhook URL is not https: request accepted but NOT sent. Check lead-config.php.');
-    reply(200, ['ok' => true, 'delivered' => false]);
+    error_log('[lead] GoHighLevel webhook URL is not https: the request was NOT sent. Check lead-config.php.');
+    reply(503, ['ok' => false, 'error' => $notSent]);
 }
 
 $parts = preg_split('/\s+/', $lead['name']);
@@ -141,16 +145,16 @@ for ($attempt = 0; $attempt < 2; $attempt++) {
         CURLOPT_RETURNTRANSFER => true,
         CURLOPT_TIMEOUT => 8,
     ]);
-    $res = curl_exec($ch);
+    curl_exec($ch);
     $status = (int) curl_getinfo($ch, CURLINFO_RESPONSE_CODE);
     curl_close($ch);
     if ($status >= 200 && $status < 300) {
-        reply(200, ['ok' => true, 'delivered' => true]);
+        reply(200, ['ok' => true]);
     }
-    error_log("[lead] GoHighLevel webhook answered {$status}: " . substr((string) $res, 0, 300));
+    error_log("[lead] GoHighLevel webhook answered {$status}");
     if ($status !== 0 && $status !== 429 && $status < 500) break;
     usleep(600000);
 }
 
 // Nothing saved the request: tell the visitor so they can call instead.
-reply(502, ['ok' => false, 'error' => 'We could not send your request. Please try again or call (847) 972-2540.']);
+reply(502, ['ok' => false, 'error' => $notSent]);

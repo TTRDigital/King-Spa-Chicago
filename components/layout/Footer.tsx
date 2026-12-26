@@ -8,7 +8,7 @@ const isExternal = (href: string) => /^(https?:|tel:|mailto:)/.test(href);
 
 function A({ href, className, children }: { href: string; className?: string; children: React.ReactNode }) {
   if (isExternal(href)) return <a href={href} className={className} {...(href.startsWith("http") ? { target: "_blank", rel: "noopener" } : {})}>{children}</a>;
-  // No prefetch: some footer links lead to pages the old site never had (kept as they were), which would log 404s.
+  // No prefetch: the footer is on every page and rarely used.
   return <Link href={href} className={className} prefetch={false}>{children}</Link>;
 }
 
