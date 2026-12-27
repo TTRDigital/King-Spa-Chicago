@@ -60,9 +60,9 @@ export const massagePage = {
         icon: "cbd",
         title: "CBD Oil Massage",
         description:
-          "CBD oil penetrates deeply to reduce inflammation and ease joint discomfort without psychoactive effects.",
+          "A relaxing massage with CBD oil. Please choose a massage without CBD if you are pregnant or breastfeeding. If you take medication, ask your doctor or pharmacist first.",
         benefits: [
-          "Relieves joint pain",
+          "Eases tired muscles",
           "Reduces anxiety",
           "Anti-inflammatory",
         ],

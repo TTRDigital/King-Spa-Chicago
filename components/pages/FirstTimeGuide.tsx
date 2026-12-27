@@ -91,7 +91,7 @@ export async function FirstTimeGuideView({ data }: { data: typeof firstTimeGuide
                 </div>
                 <div className="w-full p-[10px] md:w-[66.667%]">
                   <h2 className={`${tang} text-[20px] leading-[20px] md:text-[22px] md:leading-[22px]`}>{s.title}</h2>
-                  <p className={`mt-[20px] font-mulish text-[16px] leading-[24px] text-body ${i === steps.items.length - 1 ? "" : "mb-[14px]"}`}>{s.text}</p>
+                  <p className={`mt-[20px] whitespace-pre-line font-mulish text-[16px] leading-[24px] text-body ${i === steps.items.length - 1 ? "" : "mb-[14px]"}`}>{s.text}</p>
                   {s.note ? (
                     <div className="mt-[35px] border-t border-body bg-[rgba(174,84,80,0.1)] pt-[17px] pb-[14px] pl-[24px]">
                       <p className="font-recoleta text-[16px] leading-[24px] text-body">{s.note}</p>

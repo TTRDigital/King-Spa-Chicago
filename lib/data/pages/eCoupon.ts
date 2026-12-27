@@ -56,7 +56,7 @@ export const eCouponPage = {
     includesHeading: "Your Day Pass Includes:",
     includes: [
       "All-day admission – no appointment required",
-      "Access to all 11 specialty saunas, including the Bul Han Jing Mak (Fire Sudatorium) heated to 390°F, the Gold Pyramid Sauna lined with 23K gold leaf, the Salt Dome, Ice Room, and more",
+      "Access to all 11 specialty saunas, including the Bul Han Jing Mak (Fire Sudatorium, ages 15 and up) heated to 390°F, the Gold Pyramid Sauna lined with 23K gold leaf, the Salt Dome, Ice Room, and more",
       "Gender-separated bathhouse with soaking tubs, cold plunge, and steam rooms",
       "Relaxation lounges and heated floors",
       "Locker, towels, and spa attire provided",
