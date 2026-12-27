@@ -32,7 +32,7 @@ export const homePage = {
   intro: {
     image: images.guestsResting,
     heading: "Experience Korean Spa Culture & Wellness",
-    text: "For over 20 years, King Spa & Sauna has brought authentic Korean wellness traditions to Chicago. Our facility features 11 specialty saunas built with traditional materials—oak, charcoal, clay, amethyst, Himalayan salt, and 23K gold—alongside therapeutic pools, relaxation spaces, and a full menu of spa treatments. At the center of it all is the experience you can’t find anywhere else: the region’s only authentic Korean Body Scrub and the Bul Han Jing Mak, the hottest sauna in the world at 390°F. We invite you to come *heal and feel* at King Spa & Sauna today.",
+    text: "For over 20 years, King Spa & Sauna has brought authentic Korean wellness traditions to Chicago. Our facility features 11 specialty saunas built with traditional materials—oak, charcoal, clay, amethyst, Himalayan salt, and 23K gold—alongside therapeutic pools, relaxation spaces, and a full menu of spa treatments. At the center of it all is the experience you can’t find anywhere else: the region’s only authentic Korean Body Scrub and the Bul Han Jing Mak, the hottest sauna in the world at 390°F (ages 15 and up). We invite you to come *heal and feel* at King Spa & Sauna today.",
     button: { label: "Discover First-Time Guide", href: "/first-time-guide/" },
   },
   sanctuary: {
@@ -46,9 +46,9 @@ export const homePage = {
         items: [
           { title: "Charcoal Sauna", text: "Natural charcoal absorbs toxins and impurities while gentle heat soothes tension and supports digestion.", image: images.aboutCharcoal },
           { title: "Amethyst + Hinoki", text: "Calming amethyst crystals and aromatic hinoki wood combine to relieve stress and purify the respiratory system.", image: images.aboutAmethyst },
-          { title: "Pink Salt Dome", text: "Himalayan salt creates healing negative ions that detoxify deeply and enhance respiratory health.", image: images.saltRoom },
-          { title: "Fire Sudatorium", text: "The world's hottest sauna at 390°F—a 500-year-old tradition that delivers profound detoxification and pain relief.", image: images.sudatoriumFront },
-          { title: "Bul Ga Ma Sauna", text: "Our patented elvan-stone sauna reaches 800°F to purify blood and stimulate powerful cellular renewal.", image: images.aboutBulgama },
+          { title: "Pink Salt Dome", text: "Himalayan salt walls and gentle, soothing heat. If you have asthma or another lung condition, ask your doctor first.", image: images.saltRoom },
+          { title: "Fire Sudatorium", text: "Our hottest sauna, at 390°F: a 500-year-old tradition of brief, intense heat, for guests 15 and older only.", image: images.sudatoriumFront },
+          { title: "Bul Ga Ma Sauna", text: "Our patented elvan-stone sauna reaches 800°F for deep, penetrating warmth.", image: images.aboutBulgama },
           { title: "Base Rock Sauna", text: "Mineral-rich Siraka block emits far-infrared rays that boost metabolism and restore full-body energy.", image: images.baseRock },
           { title: "Gold Pyramid Sauna", text: "23K gold leaf amplifies heat evenly to enhance circulation, radiance, and deep mental clarity.", image: images.aboutPyramid },
           { title: "Ice Room", text: "Cold air therapy tightens pores, reduces inflammation, and re-energizes body and mind after heat treatments.", image: images.aboutIce },

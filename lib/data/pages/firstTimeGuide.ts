@@ -29,13 +29,13 @@ export const firstTimeGuidePage = {
       {
         number: images.num02,
         title: "The Bath Ritual",
-        text: "Head to the gender-separated wet areas—the heart of traditional jjimjilbang culture. Shower thoroughly, then alternate between warm and cold baths to awaken circulation. Many guests describe this as “pressing a reset button.”",
+        text: "Head to the gender-separated wet areas—the heart of traditional jjimjilbang culture. Shower thoroughly, then alternate between warm and cold baths to awaken circulation. Many guests describe this as “pressing a reset button.”\nHeat isn’t for everyone. Please skip the hot rooms, hot baths and steam rooms if you are pregnant, have been drinking, or have recently had a heart attack or stroke. Ask your doctor first if you have a heart condition, high or low blood pressure, diabetes or epilepsy, if you are over 65 or under 16, or if you take medication. Skip the cold plunge if you are pregnant or have any heart condition.",
         note: "This is also where you can book a Korean Body Scrub—our signature treatment.",
       },
       {
         number: images.num03,
         title: "Explore the Saunas",
-        text: "Change into provided loungewear and step into the co-ed common areas. Explore nine specialty sauna rooms, each designed with different minerals, temperatures, and therapeutic benefits.",
+        text: "Change into provided loungewear and step into the co-ed common areas. Explore nine specialty sauna rooms, each designed with different minerals, temperatures, and therapeutic benefits. The Fire Sudatorium is for guests 15 and older only.",
         note: "",
       },
       {

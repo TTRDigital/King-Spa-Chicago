@@ -73,7 +73,7 @@ export const womensBodyScrubPage = {
     eyebrow: "- The Process -",
     heading: "The Four Steps of Renewal",
     steps: [
-      { number: "01", title: "Warm Bath & Sauna Ritual", text: "Spend 10–20 minutes in the hot bath or sauna rooms. Heat softens the skin and opens pores, making exfoliation gentle yet far more effective.", spaceBelow: 14 },
+      { number: "01", title: "Warm Bath & Sauna Ritual", text: "Spend up to 15 minutes in the hot bath or sauna rooms. Heat softens the skin and opens pores, making exfoliation gentle yet far more effective.", spaceBelow: 14 },
       { number: "02", title: "The Scrub Treatment", text: "On a warm, wet table, your practitioner uses exfoliating mitts with precise, sweeping motions — every inch addressed with care." },
       { number: "03", title: "Rinse & Replenish", text: "Thorough rinsing followed by nourishing oils or CBD to seal in moisture and extend the post-scrub glow." },
       { number: "04", title: "Rest & Hydrate", text: "Rest in our lounges and hydrate. Avoid re-exfoliating for 48–72 hours — your skin is at its most receptive." },
@@ -108,7 +108,7 @@ export const womensBodyScrubPage = {
     wait: [
       "You have active sunburn, open wounds, or significant skin irritation",
       "You had a chemical peel, retinoid treatment, or laser procedure within the past 7 days",
-      "You are in your first trimester of pregnancy — consult your physician first",
+      "You are pregnant, at any stage. Please skip the saunas, hot baths, steam rooms and cold plunge, and check with your doctor before booking a scrub",
       "You had fresh waxing or laser hair removal within the past 48 hours",
       "You are unwilling to communicate pressure preferences with your practitioner",
     ],
@@ -120,7 +120,7 @@ export const womensBodyScrubPage = {
     steps: [
       { number: "01", title: "Shower & Warm Bath", text: "Rinse and soak in the warm bath for 10–15 minutes to soften skin.", spaceBelow: 14.4 },
       { number: "02", title: "Sauna Circuit", text: "Spend time in the Base Rock, Salt, or Charcoal rooms. The sweat lifts what the scrub will remove." },
-      { number: "03", title: "Optional Cold Plunge", text: "A brief cool refreshes circulation. Skip if you have sensitive skin." },
+      { number: "03", title: "Optional Cold Plunge", text: "A brief cool refreshes circulation. Skip if you have sensitive skin or any heart condition, or are pregnant." },
       { number: "04", title: "Your Scrub Session", text: "Relax and breathe. Communicate your pressure preference your comfort is the priority.", spaceBelow: 14.4 },
       { number: "05", title: "Rest & Hydrate After", text: "Drink water, rest in the lounge, and avoid re-exfoliating for 48–72 hours." },
     ],

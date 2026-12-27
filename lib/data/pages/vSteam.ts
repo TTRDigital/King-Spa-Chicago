@@ -208,7 +208,7 @@ export const vSteamPage = {
       {
         question: "Is V-Steam safe for first-timers?",
         answer:
-          "Yes. The steam intensity is gentle and comfortable. Your attendant ensures proper temperature throughout the session.",
+          "The steam is kept gentle, and your attendant ensures proper temperature throughout the session. Still, steam can burn delicate skin, so say so right away if it feels too hot. If you have pelvic pain, unusual discharge or odor, please see your healthcare provider first.",
       },
       {
         question: "How often should I do it?",
@@ -228,7 +228,7 @@ export const vSteamPage = {
       {
         question: "Can I do V-Steam if I have an IUD or other contraceptive?",
         answer:
-          "Yes. The treatment does not interfere with contraceptives. However, if you have specific concerns, consult your healthcare provider.",
+          "Please ask your healthcare provider first.",
       },
       {
         question: "Does it hurt?",

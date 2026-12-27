@@ -227,7 +227,7 @@ export function SaunaView({ data }: { data: typeof saunaPage }) {
                 <span className="ks-section-label">{sequencing.label}</span>
                 <h2>{sequencing.title}</h2>
                 <div className="ks-divider" />
-                <p style={{ marginTop: 20 }}>{sequencing.text}</p>
+                <p style={{ marginTop: 20, whiteSpace: "pre-line" }}>{sequencing.text}</p>
               </div>
               <div className="ks-sequence-flow">
                 {sequencing.flow.map((f, i) => (

@@ -73,7 +73,7 @@ export const mensBodyScrubPage = {
     eyebrow: "- The Process -",
     heading: "The Four Steps of Renewal",
     steps: [
-      { number: "01", title: "Soak & Prep Your Skin", text: "Spend 15–20 minutes in the men’s hot bath to fully open your pores and soften surface skin. This step is critical — it determines how much the scrub is able to remove." },
+      { number: "01", title: "Soak & Prep Your Skin", text: "Spend up to 15 minutes in the men’s hot bath to fully open your pores and soften surface skin. This step is critical — it determines how much the scrub is able to remove." },
       { number: "02", title: "The Seshin Treatment", text: "Male attendant will perform the full body scrub using traditional Italian mitts — working systematically from neck to feet, front and back, with deliberate and powerful strokes." },
       { number: "03", title: "Deep & Rinse", text: "Warm water rinses the accumulated dead skin away, revealing the fresh layer beneath. If you selected an oil or bubble add-on, it is applied at this stage for maximum absorption." },
       { number: "04", title: "Rest & Recover", text: "Rest and allow your skin to breathe fully for at least 30 minutes following the scrub — making the most of what has been revealed and allowing the treatment to complete its effects.", spaceBelowDesktop: 10 },
@@ -121,7 +121,7 @@ export const mensBodyScrubPage = {
       { number: "01", title: "Arrive Hydrated", text: "Drink plenty of water before your visit. Well-hydrated skin responds significantly better to exfoliation and releases dead cells more effectively." },
       { number: "02", title: "Shower First", text: "Rinse off before entering the bath area — but do not use any lotion, oil, or body scrub product before your visit. These coat the skin and prevent effective exfoliation." },
       { number: "03", title: "Avoid All Things on Skin", text: "A thorough seshin is facilitated when nothing has been applied to the skin. Skip deodorant, body spray, and any other product from the neck down before your appointment." },
-      { number: "04", title: "Soak Before Scrub", text: "Relax in the hot bath for at least 15–20 minutes before your session. This primes the skin for exfoliation and makes your treatment dramatically more effective." },
+      { number: "04", title: "Soak Before Scrub", text: "Relax in the hot bath for up to 15 minutes before your session. This primes the skin for exfoliation and makes your treatment dramatically more effective." },
       { number: "05", title: "Moisturize After (Not Before)", text: "Moisturize immediately after your session while skin is still slightly damp. This is when your skin will absorb hydration most deeply and effectively." },
     ],
   },

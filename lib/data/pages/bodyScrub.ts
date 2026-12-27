@@ -83,7 +83,7 @@ export const bodyScrubPage = {
       {
         icon: images.iconSteamSoak,
         title: "Steam and Soak",
-        text: "Begin with a 15–30 minute soak in our therapeutic hot tubs, located in the gender-separated bathhouse. The warm water opens your pores and softens your skin, preparing your body for thorough exfoliation. As is customary in Korean Body Scrub tradition, nudity is required in the bathhouse area to ensure a complete treatment.",
+        text: "Begin with a soak of up to 15 minutes in our therapeutic hot tubs, located in the gender-separated bathhouse. Step out sooner if you feel hot or lightheaded. The warm water opens your pores and softens your skin, preparing your body for thorough exfoliation. As is customary in Korean Body Scrub tradition, nudity is required in the bathhouse area to ensure a complete treatment.",
       },
       {
         icon: images.iconExfoliation,
@@ -104,7 +104,7 @@ export const bodyScrubPage = {
     steps: [
       { title: "Book your scrub:", text: "Pay your admission at the front desk and receive your locker wristband." },
       { title: "Head to the bathhouse", text: "Enter the locker room, change, and speak with a staff member to book your scrub." },
-      { title: "Soak and prepare", text: "Spend 15–30 minutes in the hot tubs to soften your skin before your treatment." },
+      { title: "Soak and prepare", text: "Spend up to 15 minutes in the hot tubs to soften your skin before your treatment." },
       { title: "Enjoy your scrub", text: "Your attendant will find you when it's time for your treatment." },
       { title: "Continue your spa day", text: "After your scrub, explore our saunas, pools, and relaxation spaces for as long as you'd like." },
     ],
@@ -139,7 +139,7 @@ export const bodyScrubPage = {
       },
       {
         question: "How should I prepare for a Korean Body Scrub?",
-        answer: "Arrive with clean skin, free of lotions or oils. Avoid shaving or waxing for at least 24–48 hours before your treatment. Plan to soak in the hot tubs for 15–30 minutes before your scrub to soften your skin.",
+        answer: "Arrive with clean skin, free of lotions or oils. Avoid shaving or waxing for at least 24–48 hours before your treatment. Plan to soak in the hot tubs for up to 15 minutes before your scrub to soften your skin.",
       },
       {
         question: "What should I do after a Korean Body Scrub?",

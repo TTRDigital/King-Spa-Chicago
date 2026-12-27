@@ -66,10 +66,10 @@ export const saunaPage = {
         meta: "110°F • Purification",
         image: images.saltRoom,
         experience:
-          "Constructed with ancient Himalayan salt rocks, over 350 million years old. These mineral-rich stones help purify the air and the body, supporting respiratory health.",
+          "Constructed with ancient Himalayan salt rocks, over 350 million years old. If you have asthma or another lung condition, ask your doctor before using this room.",
         tags: ["Himalayan Salt", "Minerals"],
         benefits: [
-          "Supports respiratory function",
+          "Calm, quiet warmth",
           "Natural skin exfoliation",
           "Gentle, manageable heat",
         ],
@@ -83,7 +83,7 @@ export const saunaPage = {
           'Plastered with Hwangto (yellow mud), known as "solar energy storage." This living earth radiates a unique infrared heat that feels deeply grounding and comforting.',
         tags: ["Yellow Mud", "Living Earth"],
         benefits: [
-          "Detoxifies heavy metals",
+          "Deep, earthy warmth",
           "Reduces inflammation",
           "Calms the mind",
         ],
@@ -94,7 +94,7 @@ export const saunaPage = {
         meta: "115°F • Detox",
         image: images.charcoalRoom,
         experience:
-          "Lined with activated oak charcoal, a powerful natural filter. This room offers a sterile, pure environment perfect for those with skin sensitivities or allergies.",
+          "Lined with activated oak charcoal, a powerful natural filter. This room offers a calm, gently warm environment. If heat or sweat irritates your skin, keep your visit short.",
         tags: ["Oak Charcoal", "Negative Ions"],
         benefits: [
           "Absorbs toxins",
@@ -150,12 +150,12 @@ export const saunaPage = {
         meta: "390°F • Extreme",
         image: images.fireSudatorium,
         experience:
-          "**Must be 15+ years old.** The hottest room in the facility. A traditional dome heated by burning oak wood. Guests enter wrapped in a thick blanket for a brief, intense session.",
+          "**Must be 15+ years old.** The hottest room in the facility. A traditional dome heated by burning oak wood. Guests enter wrapped in a thick blanket for a brief, intense session. Please stay out if you are pregnant, have been drinking, or have recently had a heart attack or stroke.",
         tags: ["Oak Wood Fire", "Traditional Kiln"],
         benefits: [
           "Deepest level of detoxification",
-          "Relieves deep-seated pain",
-          "Strengthens immunity",
+          "Deep, intense warmth",
+          "A 15th-century tradition",
         ],
       },
     ],
@@ -163,7 +163,7 @@ export const saunaPage = {
   sequencing: {
     label: "Your Ritual",
     title: "How to Sequence Your Journey",
-    text: "The traditional Korean approach follows a rhythm that supports the body's natural responses.",
+    text: "The traditional Korean approach follows a rhythm that supports the body's natural responses.\nHeat isn’t for everyone. Please skip the hot rooms, hot baths and steam rooms if you are pregnant, have been drinking, or have recently had a heart attack or stroke. Ask your doctor first if you have a heart condition, high or low blood pressure, diabetes or epilepsy, if you are over 65 or under 16, or if you take medication. Skip the cold plunge if you are pregnant or have any heart condition.",
     flow: [
       { label: "Light Heat", sub: "100–115°F" },
       { label: "Intense Heat", sub: "120–390°F" },
@@ -179,7 +179,7 @@ export const saunaPage = {
       {
         number: "02",
         title: "Build Intensity",
-        text: "Move to the Base Rock Room, Bulgama, or Pyramid Room (120–155°F). For the ultimate experience, try the Fire Sudatorium.",
+        text: "Move to the Base Rock Room, Bulgama, or Pyramid Room (120–155°F). The Fire Sudatorium is our hottest room, for guests 15 and older only. Read the tips below before you go in.",
       },
       {
         number: "03",
@@ -196,7 +196,7 @@ export const saunaPage = {
     tips: [
       "Hydrate before, during, and after your visit",
       "Limit hot rooms to 15–20 min; Fire Sudatorium to 5–10 min",
-      "Listen to your body—if dizzy or uncomfortable, exit and rest",
+      "Never fall asleep in a hot room, and leave at once if you feel dizzy or unwell. Sit or lie down somewhere cool, sip some water and tell our staff. If someone faints, seems confused or has a seizure, get them out of the heat, call 911 and tell our staff. Take off any blanket, cool them with cold, wet towels, stay with them and give them nothing to drink.",
       "Ice Room works best in brief visits between heat sessions",
       "Allow 4–6 hours to fully experience all rooms at a relaxed pace",
       "Fire Sudatorium requires protective cloth; guests 15+ only",
