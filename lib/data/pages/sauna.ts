@@ -196,7 +196,7 @@ export const saunaPage = {
     tips: [
       "Hydrate before, during, and after your visit",
       "Limit hot rooms to 15–20 min; Fire Sudatorium to 5–10 min",
-      "Never fall asleep in a hot room, and leave at once if you feel dizzy or unwell. Sit or lie down somewhere cool, sip some water and tell our staff. If someone faints, seems confused or has a seizure, get them out of the heat, call 911 and tell our staff. Cool them with wet towels and give them nothing to drink.",
+      "Never fall asleep in a hot room, and leave at once if you feel dizzy or unwell. Sit or lie down somewhere cool, sip some water and tell our staff. If someone faints, seems confused or has a seizure, get them out of the heat, call 911 and tell our staff. Take off any blanket, cool them with cold, wet towels, stay with them and give them nothing to drink.",
       "Ice Room works best in brief visits between heat sessions",
       "Allow 4–6 hours to fully experience all rooms at a relaxed pace",
       "Fire Sudatorium requires protective cloth; guests 15+ only",
